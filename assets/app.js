@@ -170,7 +170,7 @@ D.stays.forEach(s => { s.ds = parse(s.start); s.de = parse(s.end); });
 const HOMES = D.stays.filter(s => s.type === 'home').sort((a, b) => a.ds.from < b.ds.from ? -1 : 1);
 const TRIPS = Object.values(TR).sort((a, b) => a.d.from < b.d.from ? -1 : 1);
 const STUDY = D.stays.filter(s => s.type !== 'home').sort((a, b) => a.ds.from < b.ds.from ? -1 : 1);
-const YEARS = (() => { const ys = D.visits.map(v => v.year).filter(Boolean).concat(TRIPS.map(x => x.year)); const a = Math.min(...ys), b = Math.max(...ys); return Array.from({ length: b - a + 1 }, (_, i) => a + i); })();
+const YEARS = (() => { const ys = D.visits.map(v => v.year).filter(Boolean).concat(TRIPS.map(x => x.year), D.stays.filter(x => x.type === 'home').map(x => +x.start.slice(0, 4))); const a = Math.min(...ys)      /* the range opens with the first home, not the first trip */, b = Math.max(...ys); return Array.from({ length: b - a + 1 }, (_, i) => a + i); })();
 const inY = y => !YR || (y >= YR[0] && y <= YR[1]);
 // a trip belongs to every year it touches, so one that runs over New Year shows in both
 // the year a leg was made: its own date, or for an undated return leg the year the trip ended
