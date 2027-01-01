@@ -1,0 +1,18 @@
+id,place_id,type,start,end,certainty,note
+home-sanmenxia,sanmenxia,home,1996-02,2005-07~2005-08,remembered,"Moved in summer 2005, July or August"
+home-zhengzhou,zhengzhou,home,2005-07~2005-08,2014-08-20,remembered,"Returns between 2014 and 2017 are trips with visit purpose ""home"""
+school-yucai,yucai-primary-school,school,2002-09,2005-06,remembered,
+school-sida,sida-foreign-language-primary-school,school,2005-09,2008-06,remembered,
+school-zfl-middle,zhengzhou-foreign-language-middle-school,school,2008-09,2011-06,remembered,
+school-zfl-high,zhengzhou-foreign-language-school,school,2011-09,2014-06,remembered,
+home-hong-kong,hong-kong,home,2014-08-20,2017-01-04,documented,
+uni-polyu,hong-kong-polytechnic-university,university,2014-08-25,2018-05-22,documented,
+home-birmingham,birmingham,home,2017-01-04,2017-06-26,documented,
+home-zhengzhou-2,zhengzhou,home,2017-06-30,2017-08-19,documented,Summer between Birmingham and Hong Kong
+home-hong-kong-2,hong-kong,home,2017-08-19,2018-05-22,documented,
+uni-birmingham,university-of-birmingham,university,2017-01-06,2017-05-12,documented,Exchange
+home-zhengzhou-3,zhengzhou,home,2018-05-22,2018-09-18,documented,Summer between Hong Kong and Oxford
+home-oxford,oxford,home,2018-09-19,2023-11-10,documented,
+uni-oxford-msc,hertford-college,university,2018-10-01,2019-09-06,documented,MSc
+uni-oxford-dphil,worcester-college,university,2019-10-14,2023-10-13,documented,DPhil
+home-seattle,seattle,home,2023-11-10,,documented,

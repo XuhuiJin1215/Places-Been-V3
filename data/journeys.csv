@@ -1,0 +1,640 @@
+trip_id,seq,from_id,to_id,mode,date,note
+1998-xiping,1,sanmenxia,xiping,road,,
+1999-laoting,1,sanmenxia,tangshan,train,,
+1999-laoting,2,tangshan,laoting,road,,
+2004-shijiazhuang,1,sanmenxia,shijiazhuang,road,,
+2005-laoting,1,sanmenxia,tangshan,train,,
+2005-laoting,2,tangshan,laoting,road,,
+2006-hainan,1,zhengzhou,cgo,road,2006-01-10,
+2006-hainan,2,cgo,syx,flight,2006-01-10,Direct
+2006-hainan,3,syx,sanya,road,2006-01-10,
+2006-hainan,4,sanya,wanning,road,,
+2006-hainan,5,wanning,qionghai,road,,
+2006-hainan,6,qionghai,sanya,road,,
+2006-hainan,7,sanya,syx,road,2006-01-17,
+2006-hainan,8,syx,cgo,flight,2006-01-17,Direct
+2006-hainan,9,cgo,zhengzhou,road,2006-01-17,
+2006-beijing,1,zhengzhou,beijing,road,,
+2006-east-china,1,zhengzhou,nanjing,train,,
+2006-east-china,2,nanjing,suzhou,road,,
+2006-east-china,3,suzhou,kunshan,road,,Day trip to Zhouzhuang
+2006-east-china,4,kunshan,suzhou,road,,Day trip to Zhouzhuang
+2006-east-china,5,suzhou,shanghai,road,,
+2006-east-china,6,shanghai,hangzhou,road,,
+2006-east-china,7,hangzhou,zhengzhou,train,,
+2007-guilin,1,zhengzhou,guilin,train,,
+2007-guilin,2,guilin,yangshuo,road,,
+2007-guilin,3,yangshuo,guilin,road,,
+2007-guilin,4,guilin,zhengzhou,train,,
+2007-sanmenxia,1,zhengzhou,sanmenxia,train,,
+2008-xiping-zhoukou,1,zhengzhou,xiping,train,,Likely train
+2008-xiping-zhoukou,2,xiping,zhoukou,road,,
+2008-xiping-zhoukou,3,zhoukou,xiping,road,,
+2008-xiping-zhoukou,4,xiping,zhengzhou,train,,
+2008-baiyun-dengfeng,1,zhengzhou,song-county,road,,
+2008-baiyun-dengfeng,2,song-county,dengfeng,road,,
+2008-baiyun-dengfeng,3,dengfeng,zhengzhou,road,,
+2009-beijing,1,zhengzhou,beijing,train,,
+2009-usa,1,zhengzhou,beijing,train,2009-06-28,
+2009-usa,2,beijing,pek,road,2009-06-29,
+2009-usa,3,pek,icn,flight,2009-06-29,KE856
+2009-usa,4,icn,lax,flight,2009-06-29,Same-day connection inside Incheon Airport
+2009-usa,5,lax,los-angeles,road,2009-06-29,
+2009-usa,6,los-angeles,san-bernardino,road,2009-07-01,Day trip
+2009-usa,7,san-bernardino,los-angeles,road,2009-07-01,Day trip
+2009-usa,8,los-angeles,san-diego,road,2009-07-06,Day trip
+2009-usa,9,san-diego,los-angeles,road,2009-07-06,Day trip
+2009-usa,10,los-angeles,lax,road,2009-07-08,
+2009-usa,11,lax,iad,flight,2009-07-08,
+2009-usa,12,iad,washington-dc,road,2009-07-08,
+2009-usa,13,washington-dc,philadelphia,road,2009-07-09~2009-07-10,
+2009-usa,14,philadelphia,niagara-falls-ny,road,2009-07-09~2009-07-10,
+2009-usa,15,niagara-falls-ny,cambridge-ma,road,2009-07-10~2009-07-11,
+2009-usa,16,cambridge-ma,new-haven,road,2009-07-11~2009-07-12,
+2009-usa,17,new-haven,new-york,road,2009-07-12~2009-07-13,
+2009-usa,18,new-york,jfk,train,2009-07-14,
+2009-usa,19,jfk,icn,flight,2009-07-14,
+2009-usa,20,icn,pek,flight,2009-07-15,KE851
+2009-usa,21,pek,beijing,road,2009-07-15,
+2009-usa,22,beijing,zhengzhou,train,2009-07-16,ASSUMED train; mode not stated
+2011-kaifeng,1,zhengzhou,kaifeng,road,2011-02-16,
+2011-beijing,1,zhengzhou,beijing,train,2011-04-29,Return train on 2011-05-03
+2011-shandong-dalian,1,zhengzhou,qingdao,train,,
+2011-shandong-dalian,2,qingdao,yantai,road,,Stop at Penglai
+2011-shandong-dalian,3,yantai,weihai,road,,
+2011-shandong-dalian,4,weihai,dalian,ferry,,
+2011-shandong-dalian,5,dalian,dlc,road,2011-08-15,
+2011-shandong-dalian,6,dlc,cgo,flight,2011-08-15,
+2011-shandong-dalian,7,cgo,zhengzhou,road,2011-08-15,
+2014-jinan,1,zhengzhou,jinan,train,2014-06-27,Return train on 2014-06-28
+2014-kaifeng,1,zhengzhou,kaifeng,road,2014-07-10,
+2014-australia-nz,1,zhengzhou,cgo,road,2014-07-24,
+2014-australia-nz,2,cgo,can,flight,2014-07-24,
+2014-australia-nz,3,can,mel,flight,2014-07-24,CZ321
+2014-australia-nz,4,mel,melbourne,road,2014-07-24,
+2014-australia-nz,5,melbourne,mel,road,2014-07-26,
+2014-australia-nz,6,mel,ool,flight,2014-07-26,
+2014-australia-nz,7,ool,gold-coast,road,2014-07-26,
+2014-australia-nz,8,gold-coast,brisbane,road,2014-07-26,
+2014-australia-nz,9,brisbane,gold-coast,road,2014-07-26,
+2014-australia-nz,10,gold-coast,ool,road,2014-07-28,
+2014-australia-nz,11,ool,akl,flight,2014-07-28,
+2014-australia-nz,12,akl,auckland,road,2014-07-28,
+2014-australia-nz,13,auckland,rotorua,road,2014-07-28~2014-07-29,
+2014-australia-nz,14,rotorua,auckland,road,2014-07-30~2014-07-31,
+2014-australia-nz,15,auckland,akl,road,2014-07-31,
+2014-australia-nz,16,akl,syd,flight,2014-07-31,
+2014-australia-nz,17,syd,sydney,road,2014-07-31,
+2014-australia-nz,18,sydney,blue-mountains,road,2014-08-02,Day trip by coach
+2014-australia-nz,19,blue-mountains,sydney,road,2014-08-02,Day trip by coach
+2014-australia-nz,20,sydney,syd,road,2014-08-04,
+2014-australia-nz,21,syd,can,flight,2014-08-04,CZ326
+2014-australia-nz,22,can,cgo,flight,2014-08-04,
+2014-australia-nz,23,cgo,zhengzhou,road,2014-08-04,
+2014-move-hong-kong,1,zhengzhou,cgo,road,2014-08-20,
+2014-move-hong-kong,2,cgo,hkg,flight,2014-08-20,CZ3073
+2014-move-hong-kong,3,hkg,hong-kong,road,2014-08-20,
+2014-macau,1,hong-kong,macau,ferry,2014-12-15,Return ferry on 2014-12-16
+2014-12-zhengzhou,1,hong-kong,hkg,road,2014-12-20,
+2014-12-zhengzhou,2,hkg,cgo,flight,2014-12-20,UO1302
+2014-12-zhengzhou,3,cgo,zhengzhou,road,2014-12-20,
+2014-12-zhengzhou,4,zhengzhou,cgo,road,2015-01-07,
+2014-12-zhengzhou,5,cgo,hkg,flight,2015-01-07,CZ3073; sources disagree between 7 and 8 January
+2014-12-zhengzhou,6,hkg,hong-kong,road,2015-01-07,
+2015-02-zhengzhou,1,hong-kong,hkg,road,2015-02-15,
+2015-02-zhengzhou,2,hkg,cgo,flight,2015-02-15,CZ3074
+2015-02-zhengzhou,3,cgo,zhengzhou,road,2015-02-15,
+2015-02-zhengzhou,4,zhengzhou,cgo,road,2015-02-22,
+2015-02-zhengzhou,5,cgo,hkg,flight,2015-02-22,CZ3073
+2015-02-zhengzhou,6,hkg,hong-kong,road,2015-02-22,
+2015-europe,1,hong-kong,hkg,road,2015-07-12,
+2015-europe,2,hkg,dxb,flight,2015-07-12,EK383
+2015-europe,3,dxb,ath,flight,2015-07-13,EK105; airside transfer in Dubai
+2015-europe,4,ath,athens,train,2015-07-13,
+2015-europe,5,athens,santorini,ferry,2015-07-15,From Piraeus
+2015-europe,6,santorini,jtr,road,2015-07-16,
+2015-europe,7,jtr,fco,flight,2015-07-16,U24908
+2015-europe,8,fco,rome,train,2015-07-16,
+2015-europe,9,rome,pisa,train,2015-07-19,
+2015-europe,10,pisa,florence,train,2015-07-19,
+2015-europe,11,florence,milan,train,2015-07-20~2015-07-21,
+2015-europe,12,milan,venice,train,2015-07-23~2015-07-24,
+2015-europe,13,venice,vce,road,2015-07-25,
+2015-europe,14,vce,bcn,flight,2015-07-25,VY6401
+2015-europe,15,bcn,barcelona,train,2015-07-25,
+2015-europe,16,barcelona,madrid,train,2015-07-26~2015-07-27,
+2015-europe,17,madrid,granada,train,2015-07-28~2015-07-29,
+2015-europe,18,granada,malaga,train,2015-07-29~2015-07-30,
+2015-europe,19,malaga,agp,road,2015-07-31,
+2015-europe,20,agp,lis,flight,2015-07-31,TP1075
+2015-europe,21,lis,lisbon,train,2015-07-31,
+2015-europe,22,lisbon,sintra,train,2015-08-02,
+2015-europe,23,sintra,lisbon,train,2015-08-02,
+2015-europe,24,lisbon,lis,train,2015-08-03,
+2015-europe,25,lis,isl,flight,2015-08-03,TK1756
+2015-europe,26,isl,hkg,flight,2015-08-04,TK70; airside transfer in Istanbul
+2015-europe,27,hkg,hong-kong,road,2015-08-04,
+2015-12-zhengzhou,1,hong-kong,hkg,road,2015-12-25,
+2015-12-zhengzhou,2,hkg,cgo,flight,2015-12-25,CZ3074
+2015-12-zhengzhou,3,cgo,zhengzhou,road,2015-12-25,
+2015-12-zhengzhou,4,zhengzhou,cgo,train,2016-01-08,
+2015-12-zhengzhou,5,cgo,hkg,flight,2016-01-08,
+2015-12-zhengzhou,6,hkg,hong-kong,road,2016-01-08,
+2015-thailand,1,hong-kong,hkg,road,2015-12-17,
+2015-thailand,2,hkg,dmk,flight,2015-12-17,FD509
+2015-thailand,3,dmk,bangkok,road,2015-12-17,
+2015-thailand,4,bangkok,phra-nakhon-si-ayutthaya,road,2015-12-18,Day trip
+2015-thailand,5,phra-nakhon-si-ayutthaya,bangkok,road,2015-12-18,Day trip
+2015-thailand,6,bangkok,dmk,road,2015-12-19,
+2015-thailand,7,dmk,kbv,flight,2015-12-19,FD3215
+2015-thailand,8,kbv,krabi,road,2015-12-19,
+2015-thailand,9,krabi,kbv,road,2015-12-22,
+2015-thailand,10,kbv,cnx,flight,2015-12-22,FD3075
+2015-thailand,11,cnx,chiang-mai,road,2015-12-22,
+2015-thailand,12,chiang-mai,chiang-rai,road,2015-12-24,Day trip
+2015-thailand,13,chiang-rai,chiang-mai,road,2015-12-24,Day trip
+2015-thailand,14,chiang-mai,cnx,road,2015-12-24,
+2015-thailand,15,cnx,hkg,flight,2015-12-24,UO754
+2015-thailand,16,hkg,hong-kong,road,2015-12-24,
+2015-08-zhengzhou,1,hong-kong,shenzhen,train,2015-08-04,MTR via Futian
+2015-08-zhengzhou,2,shenzhen,zhengzhou,train,2015-08-04~2015-08-05,
+2015-08-zhengzhou,3,zhengzhou,cgo,road,2015-08-25,
+2015-08-zhengzhou,4,cgo,hkg,flight,2015-08-25,CZ3073
+2015-08-zhengzhou,5,hkg,hong-kong,road,2015-08-25,
+2015-11-fuzhou,1,hong-kong,guangzhou,train,2015-11-07,
+2015-11-fuzhou,2,guangzhou,can,train,2015-11-07,
+2015-11-fuzhou,3,can,foc,flight,2015-11-07,MF8330
+2015-11-fuzhou,4,foc,fuzhou,road,2015-11-07,
+2015-11-fuzhou,5,fuzhou,foc,road,2015-11-08,
+2015-11-fuzhou,6,foc,hkg,flight,2015-11-08,MF8001
+2015-11-fuzhou,7,hkg,hong-kong,road,2015-11-08,
+2015-11-guangzhou,1,hong-kong,guangzhou,train,2015-11-21,Through train to Guangzhou East; return on 2015-11-22
+2014-09-03-shenzhen,1,hong-kong,shenzhen,train,2014-09-03,"MTR in via Lo Wu, out via Futian"
+2014-09-11-shenzhen,1,hong-kong,shenzhen,train,2014-09-11,MTR via Lo Wu
+2014-09-21-shenzhen,1,hong-kong,shenzhen,train,2014-09-21,MTR via Futian
+2014-10-19-shenzhen,1,hong-kong,shenzhen,train,2014-10-19,MTR via Lo Wu
+2014-11-23-shenzhen,1,hong-kong,shenzhen,train,2014-11-23,MTR via Lo Wu
+2014-12-10-shenzhen,1,hong-kong,shenzhen,train,2014-12-10,MTR via Lo Wu
+2015-01-17-shenzhen,1,hong-kong,shenzhen,train,2015-01-17,MTR via Lo Wu
+2015-03-17-shenzhen,1,hong-kong,shenzhen,train,2015-03-17,MTR via Lo Wu
+2015-04-18-shenzhen,1,hong-kong,shenzhen,train,2015-04-18,"MTR in via Futian, out via Lo Wu"
+2015-09-03-shenzhen,1,hong-kong,shenzhen,train,2015-09-03,MTR via Lo Wu
+2015-09-19-shenzhen,1,hong-kong,shenzhen,train,2015-09-19,MTR via Lo Wu
+2015-10-18-shenzhen,1,hong-kong,shenzhen,train,2015-10-18,MTR via Lo Wu
+2015-11-10-shenzhen,1,hong-kong,shenzhen,train,2015-11-10,"MTR in via Lo Wu, out via Futian"
+2015-04-guangzhou,1,hong-kong,shenzhen,train,2015-04-03,MTR via Futian
+2015-04-guangzhou,2,shenzhen,guangzhou,train,2015-04-03,ASSUMED train from Shenzhen
+2015-04-guangzhou,3,guangzhou,hong-kong,train,2015-04-04,Through train from Guangzhou East
+2015-05-guangzhou,1,hong-kong,guangzhou,train,2015-05-13,Through train to Guangzhou East
+2015-05-guangzhou,2,guangzhou,hong-kong,train,2015-05-24,Through train from Guangzhou East
+2015-05-guangzhou,3,hong-kong,guangzhou,train,2015-05-27,Through train to Guangzhou East
+2015-05-guangzhou,4,guangzhou,can,train,2015-05-28,
+2015-05-guangzhou,5,can,foc,flight,2015-05-28,MF8330
+2015-05-guangzhou,6,foc,fuzhou,road,2015-05-28,
+2015-05-guangzhou,7,fuzhou,foc,road,2015-05-31,
+2015-05-guangzhou,8,foc,can,flight,2015-05-31,MF8347
+2015-05-guangzhou,9,can,guangzhou,train,2015-05-31,
+2015-05-guangzhou,10,guangzhou,hong-kong,road,2015-06-11,Via Shenzhen Bay
+2015-05-guangzhou,11,hong-kong,guangzhou,train,2015-06-11,Through train to Guangzhou East
+2015-05-guangzhou,12,guangzhou,hong-kong,train,2015-06-16,Through train from Guangzhou East
+2015-05-guangzhou,13,hong-kong,guangzhou,train,2015-06-16,Through train to Guangzhou East
+2015-05-guangzhou,14,guangzhou,can,train,2015-06-19,
+2015-05-guangzhou,15,can,cgo,flight,2015-06-19,CZ3195
+2015-05-guangzhou,16,cgo,zhengzhou,road,2015-06-19,
+2015-05-guangzhou,17,zhengzhou,cgo,road,2015-07-12,
+2015-05-guangzhou,18,cgo,hkg,flight,2015-07-12,CZ3073
+2015-05-guangzhou,19,hkg,hong-kong,road,2015-07-12,
+2016-02-zhengzhou,1,hong-kong,hkg,road,2016-02-06,
+2016-02-zhengzhou,2,hkg,cgo,flight,2016-02-06,
+2016-02-zhengzhou,3,cgo,zhengzhou,train,2016-02-06,
+2016-02-zhengzhou,4,zhengzhou,cgo,train,2016-02-14,
+2016-02-zhengzhou,5,cgo,hkg,flight,2016-02-14,
+2016-02-zhengzhou,6,hkg,hong-kong,road,2016-02-14,
+2016-03-29-shenzhen,1,hong-kong,shenzhen,train,2016-03-29,MTR via Lo Wu
+2016-05-china,1,hong-kong,hkg,road,2016-05-07,
+2016-05-china,2,hkg,xmn,flight,2016-05-07,
+2016-05-china,3,xmn,xiamen,road,2016-05-07,
+2016-05-china,4,xiamen,huangshan,train,2016-05-09,
+2016-05-china,5,huangshan,yi-county,road,2016-05-10,Day trip
+2016-05-china,6,yi-county,huangshan,road,2016-05-10,Day trip
+2016-05-china,7,huangshan,she-county,road,2016-05-11,Day trip
+2016-05-china,8,she-county,huangshan,road,2016-05-11,Day trip
+2016-05-china,9,huangshan,txn,road,2016-05-11,
+2016-05-china,10,txn,sha,flight,2016-05-11,
+2016-05-china,11,sha,shanghai,train,2016-05-11,
+2016-05-china,12,shanghai,jiashan,train,2016-05-14,Day trip
+2016-05-china,13,jiashan,shanghai,train,2016-05-14,Day trip
+2016-05-china,14,shanghai,sha,train,2016-05-14,
+2016-05-china,15,sha,tsn,flight,2016-05-14,
+2016-05-china,16,tsn,tianjin,train,2016-05-14,
+2016-05-china,17,tianjin,beijing,train,2016-05-16,
+2016-05-china,18,beijing,pek,road,2016-05-19,
+2016-05-china,19,pek,xiy,flight,2016-05-19,
+2016-05-china,20,xiy,xi-an,road,2016-05-19,
+2016-05-china,21,xi-an,xiy,road,2016-05-23,
+2016-05-china,22,xiy,ctu,flight,2016-05-23,
+2016-05-china,23,ctu,guanghan,road,2016-05-23,
+2016-05-china,24,guanghan,shifang,road,2016-05-23,
+2016-05-china,25,shifang,chengdu,road,2016-05-29,
+2016-05-china,26,chengdu,ctu,road,2016-05-30,
+2016-05-china,27,ctu,hkg,flight,2016-05-30,
+2016-05-china,28,hkg,hong-kong,road,2016-05-30,
+2016-06-zhengzhou,1,hong-kong,hkg,road,2016-06-01,
+2016-06-zhengzhou,2,hkg,cgo,flight,2016-06-01,
+2016-06-zhengzhou,3,cgo,zhengzhou,train,2016-06-01,
+2016-06-zhengzhou,4,zhengzhou,cgo,train,2016-08-24,
+2016-06-zhengzhou,5,cgo,hkg,flight,2016-08-24,
+2016-06-zhengzhou,6,hkg,hong-kong,road,2016-08-24,
+2016-09-10-shenzhen,1,hong-kong,shenzhen,train,2016-09-10,MTR via Lo Wu
+2016-09-fuzhou,1,hong-kong,hkg,road,2016-09-16,
+2016-09-fuzhou,2,hkg,foc,flight,2016-09-16,
+2016-09-fuzhou,3,foc,fuzhou,road,2016-09-16,
+2016-09-fuzhou,4,fuzhou,foc,road,2016-09-18,
+2016-09-fuzhou,5,foc,hkg,flight,2016-09-18,
+2016-09-fuzhou,6,hkg,hong-kong,road,2016-09-18,
+2016-12-zhengzhou,1,hong-kong,hkg,road,2016-12-24,
+2016-12-zhengzhou,2,hkg,cgo,flight,2016-12-24,
+2016-12-zhengzhou,3,cgo,zhengzhou,train,2016-12-24,
+2016-12-zhengzhou,4,zhengzhou,shenzhen,train,2017-01-03,High-speed train
+2016-12-zhengzhou,5,shenzhen,hong-kong,road,2017-01-03,Via Huanggang
+2017-01-move-birmingham,1,hong-kong,hkg,road,2017-01-04,
+2017-01-move-birmingham,2,hkg,dxb,flight,2017-01-04,
+2017-01-move-birmingham,3,dxb,bhx,flight,2017-01-04,
+2017-01-move-birmingham,4,bhx,birmingham,train,2017-01-04,
+2017-01-22-stratford,1,birmingham,stratford-upon-avon,train,2017-01-22,
+2017-01-bristol-salisbury,1,birmingham,bristol,train,2017-01-28,
+2017-01-bristol-salisbury,2,bristol,bath,train,2017-01-28,
+2017-01-bristol-salisbury,3,bath,salisbury,train,2017-01-29,
+2017-01-bristol-salisbury,4,salisbury,amesbury,road,2017-01-29,
+2017-01-bristol-salisbury,5,amesbury,salisbury,road,2017-01-29,
+2017-01-bristol-salisbury,6,salisbury,birmingham,train,2017-01-29,
+2017-02-01-york,1,birmingham,york,train,2017-02-01,
+2017-02-cambridge-oxford,1,birmingham,cambridge,train,2017-02-04,
+2017-02-cambridge-oxford,2,cambridge,oxford,train,2017-02-05,
+2017-02-cambridge-oxford,3,oxford,birmingham,train,2017-02-05,
+2017-02-liverpool-manchester,1,birmingham,liverpool,train,2017-02-11,
+2017-02-liverpool-manchester,2,liverpool,manchester,train,2017-02-12,
+2017-02-liverpool-manchester,3,manchester,birmingham,train,2017-02-12,
+2017-02-26-london,1,birmingham,london,train,2017-02-26,
+2017-03-isles-morocco,1,birmingham,bhx,train,2017-03-21,
+2017-03-isles-morocco,2,bhx,gci,flight,2017-03-21,
+2017-03-isles-morocco,3,gci,saint-peter-port,road,2017-03-21,
+2017-03-isles-morocco,4,saint-peter-port,gci,road,2017-03-23,
+2017-03-isles-morocco,5,gci,jer,flight,2017-03-23,
+2017-03-isles-morocco,6,jer,saint-helier,road,2017-03-23,
+2017-03-isles-morocco,7,saint-helier,jer,road,2017-03-24,
+2017-03-isles-morocco,8,jer,ltn,flight,2017-03-24,
+2017-03-isles-morocco,9,ltn,london,train,2017-03-24,
+2017-03-isles-morocco,10,london,lgw,train,2017-03-28,
+2017-03-isles-morocco,11,lgw,iom,flight,2017-03-28,
+2017-03-isles-morocco,12,iom,douglas,road,2017-03-28,
+2017-03-isles-morocco,13,douglas,iom,road,2017-03-29,
+2017-03-isles-morocco,14,iom,dub,flight,2017-03-29,
+2017-03-isles-morocco,15,dub,dublin,road,2017-03-29,
+2017-03-isles-morocco,16,dublin,galway,train,2017-03-30,
+2017-03-isles-morocco,17,galway,letterfrack,road,2017-03-31,Coach day tour
+2017-03-isles-morocco,18,letterfrack,galway,road,2017-03-31,Coach day tour
+2017-03-isles-morocco,19,galway,liscannor,road,2017-04-01,Bus
+2017-03-isles-morocco,20,liscannor,galway,road,2017-04-01,Bus
+2017-03-isles-morocco,21,galway,cork,road,2017-04-01,Coach
+2017-03-isles-morocco,22,cork,ork,road,2017-04-03,
+2017-03-isles-morocco,23,ork,lgw,flight,2017-04-03,
+2017-03-isles-morocco,24,lgw,rak,flight,2017-04-03,
+2017-03-isles-morocco,25,rak,marrakesh,road,2017-04-03,
+2017-03-isles-morocco,26,marrakesh,ouarzazate,road,2017-04-05,Coach tour
+2017-03-isles-morocco,27,ouarzazate,boumalne-dades,road,2017-04-05,Coach tour
+2017-03-isles-morocco,28,boumalne-dades,tinghir,road,2017-04-06,Coach tour
+2017-03-isles-morocco,29,tinghir,merzouga,road,2017-04-06,Coach tour
+2017-03-isles-morocco,30,merzouga,fez,road,2017-04-07,Coach
+2017-03-isles-morocco,31,fez,casablanca,train,2017-04-08,
+2017-03-isles-morocco,32,casablanca,cmn,road,2017-04-09,
+2017-03-isles-morocco,33,cmn,tng,flight,2017-04-09,Same flight continues to Gibraltar
+2017-03-isles-morocco,34,tng,gib,flight,2017-04-09,
+2017-03-isles-morocco,35,gib,gibraltar,road,2017-04-09,
+2017-03-isles-morocco,36,gibraltar,gib,road,2017-04-11,
+2017-03-isles-morocco,37,gib,lhr,flight,2017-04-11,
+2017-03-isles-morocco,38,lhr,birmingham,train,2017-04-11,
+2017-04-manchester,1,birmingham,manchester,train,2017-04-20,Return on 2017-04-21
+2017-06-03-cardiff,1,birmingham,cardiff,train,2017-06-03,
+2017-06-03-cardiff,2,cardiff,birmingham,road,2017-06-03,Coach
+2017-06-move-zhengzhou,1,birmingham,bhx,train,2017-06-26,
+2017-06-move-zhengzhou,2,bhx,dxb,flight,2017-06-26,
+2017-06-move-zhengzhou,3,dxb,dubai,train,2017-06-26,
+2017-06-move-zhengzhou,4,dubai,abu-dhabi,road,2017-06-29,"Coach, same-day return"
+2017-06-move-zhengzhou,5,abu-dhabi,dubai,road,2017-06-29,Coach
+2017-06-move-zhengzhou,6,dubai,dxb,train,2017-06-30,
+2017-06-move-zhengzhou,7,dxb,inc,flight,2017-06-30,Same flight continues to Zhengzhou
+2017-06-move-zhengzhou,8,inc,cgo,flight,2017-06-30,
+2017-06-move-zhengzhou,9,cgo,zhengzhou,road,2017-06-30,
+2017-07-beijing,1,zhengzhou,beijing,train,2017-07-06,ASSUMED high-speed train; return on 2017-08-12
+2017-08-move-hong-kong,1,zhengzhou,cgo,road,2017-08-19,
+2017-08-move-hong-kong,2,cgo,szx,flight,2017-08-19,
+2017-08-move-hong-kong,3,szx,shenzhen,road,2017-08-19,
+2017-08-move-hong-kong,4,shenzhen,hong-kong,train,2017-08-19,MTR via Lo Wu
+2017-12-15-shenzhen,1,hong-kong,shenzhen,road,2017-12-15,Via Shenzhen Bay
+2017-12-15-shenzhen,2,shenzhen,hong-kong,train,2017-12-15,MTR via Lo Wu
+2017-12-zhengzhou,1,hong-kong,shenzhen,train,2017-12-22,MTR via Lo Wu
+2017-12-zhengzhou,2,shenzhen,szx,road,2017-12-22,
+2017-12-zhengzhou,3,szx,cgo,flight,2017-12-22,
+2017-12-zhengzhou,4,cgo,zhengzhou,train,2017-12-22,
+2017-12-zhengzhou,5,zhengzhou,cgo,train,2017-12-28,
+2017-12-zhengzhou,6,cgo,szx,flight,2017-12-28,
+2017-12-zhengzhou,7,szx,shenzhen,road,2017-12-28,
+2017-12-zhengzhou,8,shenzhen,hong-kong,train,2017-12-28,MTR via Lo Wu
+2017-12-japan,1,hong-kong,hkg,road,2017-12-30,
+2017-12-japan,2,hkg,kix,flight,2017-12-30,
+2017-12-japan,3,kix,kyoto,train,2017-12-30,
+2017-12-japan,4,kyoto,nara,train,2018-01-02,Same-day return
+2017-12-japan,5,nara,kyoto,train,2018-01-02,
+2017-12-japan,6,kyoto,osaka,train,2018-01-03,
+2017-12-japan,7,osaka,kix,train,2018-01-05,
+2017-12-japan,8,kix,hkg,flight,2018-01-05,
+2017-12-japan,9,hkg,hong-kong,road,2018-01-05,
+2018-01-07-shenzhen,1,hong-kong,shenzhen,train,2018-01-07,MTR via Lo Wu
+2018-05-19-shenzhen,1,hong-kong,shenzhen,train,2018-05-19,MTR via Lo Wu
+2018-02-zhengzhou,1,hong-kong,shenzhen,train,2018-02-15,MTR via Lo Wu
+2018-02-zhengzhou,2,shenzhen,szx,road,2018-02-15,
+2018-02-zhengzhou,3,szx,cgo,flight,2018-02-15,
+2018-02-zhengzhou,4,cgo,zhengzhou,train,2018-02-15,
+2018-02-zhengzhou,5,zhengzhou,cgo,train,2018-02-25,
+2018-02-zhengzhou,6,cgo,szx,flight,2018-02-25,
+2018-02-zhengzhou,7,szx,shenzhen,road,2018-02-25,
+2018-02-zhengzhou,8,shenzhen,hong-kong,train,2018-02-25,MTR via Lo Wu
+2018-05-16-macau,1,hong-kong,macau,ferry,2018-05-16,
+2018-05-move-zhengzhou,1,hong-kong,shenzhen,train,2018-05-22,MTR via Lo Wu
+2018-05-move-zhengzhou,2,shenzhen,szx,road,2018-05-22,
+2018-05-move-zhengzhou,3,szx,cgo,flight,2018-05-22,
+2018-05-move-zhengzhou,4,cgo,zhengzhou,train,2018-05-22,
+2018-06-wuhan,1,zhengzhou,wuhan,train,2018-06-24,Return on 2018-06-27
+2018-07-shanghai,1,zhengzhou,shanghai,train,2018-07-04,
+2018-07-shanghai,2,shanghai,suzhou,train,2018-07-22,Same-day return
+2018-07-shanghai,3,suzhou,shanghai,train,2018-07-22,
+2018-07-shanghai,4,shanghai,zhengzhou,train,2018-08-19,
+2018-08-nanjing,1,zhengzhou,nanjing,train,2018-08-31,Return on 2018-09-03
+2018-09-shanghai,1,zhengzhou,shanghai,train,2018-09-14,Return on 2018-09-16
+2018-09-move-oxford,1,zhengzhou,cgo,train,2018-09-18,
+2018-09-move-oxford,2,cgo,inc,flight,2018-09-18,Same flight continues to Dubai
+2018-09-move-oxford,3,inc,dxb,flight,2018-09-19,
+2018-09-move-oxford,4,dxb,lhr,flight,2018-09-19,
+2018-09-move-oxford,5,lhr,oxford,road,2018-09-19,Coach
+2018-09-london,1,oxford,london,train,2018-09-22,Return on 2018-09-24
+2018-09-birmingham-coventry,1,oxford,birmingham,train,2018-09-29,
+2018-09-birmingham-coventry,2,birmingham,coventry,road,2018-09-29,
+2018-09-birmingham-coventry,3,coventry,oxford,train,2018-09-30,
+2018-10-12-london,1,oxford,london,train,2018-10-12,
+2018-10-20-manchester,1,oxford,manchester,train,2018-10-20,
+2018-11-london,1,oxford,london,train,2018-11-28,Return on 2018-11-29
+2018-12-08-cambridge,1,oxford,cambridge,road,2018-12-08,Coach
+2018-12-alps,1,oxford,bhx,train,2018-12-09,
+2018-12-alps,2,bhx,cdg,flight,2018-12-09,
+2018-12-alps,3,cdg,paris,road,2018-12-09,
+2018-12-alps,4,paris,val-thorens,road,2018-12-11,
+2018-12-alps,5,val-thorens,geneva,road,2018-12-14,
+2018-12-alps,6,geneva,gva,road,2018-12-16,
+2018-12-alps,7,gva,lgw,flight,2018-12-16,
+2018-12-alps,8,lgw,oxford,train,2018-12-16,
+2018-12-london,1,oxford,london,road,2018-12-19,Coach; ASSUMED coach out and train back
+2018-12-london,2,london,oxford,train,2018-12-20,
+2018-12-22-london,1,oxford,london,train,2018-12-22,
+2019-01-05-windsor,1,oxford,windsor,train,2019-01-05,
+2019-02-17-woodstock,1,oxford,woodstock,road,2019-02-17,
+2019-03-italy-malta,1,oxford,lgw,road,2019-03-16,Coach
+2019-03-italy-malta,2,lgw,lin,flight,2019-03-16,
+2019-03-italy-malta,3,lin,milan,road,2019-03-16,
+2019-03-italy-malta,4,milan,verona,train,2019-03-18,
+2019-03-italy-malta,5,verona,venice,train,2019-03-18,
+2019-03-italy-malta,6,venice,tsf,road,2019-03-21,Mode assumed
+2019-03-italy-malta,7,tsf,mla,flight,2019-03-21,
+2019-03-italy-malta,8,mla,valletta,road,2019-03-21,Mode assumed
+2019-03-italy-malta,9,valletta,marsaxlokk,road,2019-03-22,Bus
+2019-03-italy-malta,10,marsaxlokk,valletta,road,2019-03-22,Bus
+2019-03-italy-malta,11,valletta,mdina,road,2019-03-23,Bus
+2019-03-italy-malta,12,mdina,qrendi,road,2019-03-23,Bus
+2019-03-italy-malta,13,qrendi,valletta,road,2019-03-23,Bus
+2019-03-italy-malta,14,valletta,mla,road,2019-03-24,Mode assumed
+2019-03-italy-malta,15,mla,lgw,flight,2019-03-24,
+2019-03-italy-malta,16,lgw,oxford,road,2019-03-24,Coach
+2019-04-10-london,1,oxford,london,train,2019-04-10,
+2019-06-porto,1,oxford,lcy,train,2019-06-09,
+2019-06-porto,2,lcy,opo,flight,2019-06-09,
+2019-06-porto,3,opo,porto,train,2019-06-09,
+2019-06-porto,4,porto,opo,train,2019-06-10,
+2019-06-porto,5,opo,lgw,flight,2019-06-10,
+2019-06-porto,6,lgw,oxford,road,2019-06-10,Coach
+2019-06-23-london,1,oxford,london,train,2019-06-23,
+2019-07-10-london,1,oxford,london,train,2019-07-10,
+2019-08-amsterdam,1,oxford,lgw,road,2019-08-21,Coach
+2019-08-amsterdam,2,lgw,ams,flight,2019-08-21,
+2019-08-amsterdam,3,ams,amsterdam,train,2019-08-21,
+2019-08-amsterdam,4,amsterdam,zaandam,train,2019-08-24,
+2019-08-amsterdam,5,zaandam,amsterdam,train,2019-08-24,
+2019-08-amsterdam,6,amsterdam,ams,train,2019-08-25,
+2019-08-amsterdam,7,ams,lgw,flight,2019-08-25,
+2019-08-amsterdam,8,lgw,oxford,road,2019-08-25,Coach
+2019-09-zhengzhou,1,oxford,lhr,road,2019-09-10,Coach
+2019-09-zhengzhou,2,lhr,cgo,flight,2019-09-10,
+2019-09-zhengzhou,3,cgo,zhengzhou,road,2019-09-10,
+2019-09-zhengzhou,4,zhengzhou,wuhan,train,2019-09-18,
+2019-09-zhengzhou,5,wuhan,zhengzhou,train,2019-09-20,
+2019-09-zhengzhou,6,zhengzhou,cgo,road,2019-09-24,
+2019-09-zhengzhou,7,cgo,lhr,flight,2019-09-24,
+2019-09-zhengzhou,8,lhr,oxford,road,2019-09-24,Coach
+2019-09-scotland,1,oxford,edinburgh,train,2019-09-27,
+2019-09-scotland,2,edinburgh,glasgow,road,2019-09-29,Coach tour
+2019-09-scotland,3,glasgow,luss,road,2019-09-29,Coach tour
+2019-09-scotland,4,luss,glen-coe,road,2019-09-29,Coach tour
+2019-09-scotland,5,glen-coe,glenfinnan,road,2019-09-29,Coach tour
+2019-09-scotland,6,glenfinnan,fort-william,road,2019-09-29,Coach tour
+2019-09-scotland,7,fort-william,fort-augustus,road,2019-09-30,Coach tour
+2019-09-scotland,8,fort-augustus,portree,road,2019-09-30,Coach tour
+2019-09-scotland,9,portree,dornie,road,2019-09-30,Coach tour
+2019-09-scotland,10,dornie,fort-william,road,2019-09-30,Coach tour
+2019-09-scotland,11,fort-william,pitlochry,road,2019-10-01,Coach tour
+2019-09-scotland,12,pitlochry,st-andrews,road,2019-10-01,Coach tour
+2019-09-scotland,13,st-andrews,edinburgh,road,2019-10-01,Coach tour
+2019-09-scotland,14,edinburgh,oxford,train,2019-10-02,
+2019-10-04-reading,1,oxford,reading,train,2019-10-04,
+2019-10-13-london,1,oxford,london,train,2019-10-13,
+2019-11-17-london,1,oxford,london,train,2019-11-17,
+2020-01-london,1,oxford,london,road,2020-01-14,Coach
+2020-01-london,2,london,oxford,train,2020-01-19,
+2020-01-21-bicester,1,oxford,bicester,train,2020-01-21,
+2020-02-15-birmingham,1,oxford,birmingham,train,2020-02-15,
+2021-06-07-london,1,oxford,london,road,2021-06-07,Coach
+2021-07-06-london,1,oxford,london,train,2021-07-06,
+2021-07-07-london,1,oxford,london,road,2021-07-07,
+2021-07-07-london,2,london,oxford,train,2021-07-07,
+2021-07-11-london,1,oxford,london,train,2021-07-11,
+2021-12-minnesota-chicago,1,oxford,lhr,road,2021-12-12,Coach
+2021-12-minnesota-chicago,2,lhr,ams,flight,2021-12-12,
+2021-12-minnesota-chicago,3,ams,msp,flight,2021-12-12,
+2021-12-minnesota-chicago,4,msp,minneapolis,road,2021-12-12,
+2021-12-minnesota-chicago,5,minneapolis,msp,road,2021-12-29,
+2021-12-minnesota-chicago,6,msp,ord,flight,2021-12-29,
+2021-12-minnesota-chicago,7,ord,chicago,road,2021-12-29,
+2021-12-minnesota-chicago,8,chicago,ord,road,2022-01-02,
+2021-12-minnesota-chicago,9,ord,msp,flight,2022-01-02,
+2021-12-minnesota-chicago,10,msp,minneapolis,road,2022-01-02,
+2021-12-minnesota-chicago,11,minneapolis,msp,road,2022-01-10,
+2021-12-minnesota-chicago,12,msp,dtw,flight,2022-01-10,
+2021-12-minnesota-chicago,13,dtw,lhr,flight,2022-01-10,
+2021-12-minnesota-chicago,14,lhr,oxford,road,2022-01-11,Coach
+2022-12-seattle,1,oxford,lhr,road,2022-12-12,Coach
+2022-12-seattle,2,lhr,sea,flight,2022-12-12,
+2022-12-seattle,3,sea,seattle,road,2022-12-12,
+2022-12-seattle,4,seattle,portland,train,2022-12-19,
+2022-12-seattle,5,portland,seattle,train,2022-12-22,
+2022-12-seattle,6,seattle,sea,road,2023-01-23,
+2022-12-seattle,7,sea,lhr,flight,2023-01-23,
+2022-12-seattle,8,lhr,oxford,road,2023-01-24,Coach
+2022-09-south-coast,1,oxford,brighton,train,2022-09-03,
+2022-09-south-coast,2,brighton,east-dean,road,2022-09-04,Bus
+2022-09-south-coast,3,east-dean,brighton,road,2022-09-04,Bus
+2022-09-south-coast,4,brighton,portsmouth,train,2022-09-05,
+2022-09-south-coast,5,portsmouth,brighton,train,2022-09-05,
+2022-09-south-coast,6,brighton,penzance,train,2022-09-06,
+2022-09-south-coast,7,penzance,st-ives,train,2022-09-07,
+2022-09-south-coast,8,st-ives,penzance,train,2022-09-07,
+2022-09-south-coast,9,penzance,porthcurno,road,2022-09-08,Bus
+2022-09-south-coast,10,porthcurno,sennen,road,2022-09-08,Bus
+2022-09-south-coast,11,sennen,penzance,road,2022-09-08,Bus
+2022-09-south-coast,12,penzance,oxford,train,2022-09-09,
+2023-04-11-birmingham,1,oxford,birmingham,train,2023-04-11,
+2023-09-17-london,1,oxford,london,train,2023-09-17,
+2023-11-move-seattle,1,oxford,lhr,road,2023-11-10,Coach
+2023-11-move-seattle,2,lhr,sea,flight,2023-11-10,
+2023-11-move-seattle,3,sea,seattle,road,2023-11-10,
+2023-11-25-bainbridge,1,seattle,bainbridge-island,ferry,2023-11-25,
+2023-07-china,1,oxford,lgw,road,2023-07-05,Coach
+2023-07-china,2,lgw,pvg,flight,2023-07-05,
+2023-07-china,3,pvg,shanghai,train,2023-07-05,
+2023-07-china,4,shanghai,zhengzhou,train,2023-07-06,
+2023-07-china,5,zhengzhou,beijing,train,2023-07-08,
+2023-07-china,6,beijing,tangshan,train,2023-07-09,
+2023-07-china,7,tangshan,laoting,road,2023-07-09,
+2023-07-china,8,laoting,tangshan,road,2023-07-11,
+2023-07-china,9,tangshan,zhengzhou,train,2023-07-11,
+2023-07-china,10,zhengzhou,xiping,road,2023-07-16,
+2023-07-china,11,xiping,luohe,road,2023-07-17,
+2023-07-china,12,luohe,zhengzhou,train,2023-07-17,
+2023-07-china,13,zhengzhou,kaifeng,train,2023-07-19,
+2023-07-china,14,kaifeng,zhengzhou,train,2023-07-19,
+2023-07-china,15,zhengzhou,cgo,road,2023-07-26,
+2023-07-china,16,cgo,hel,flight,2023-07-26,
+2023-07-china,17,hel,lhr,flight,2023-07-26,
+2023-07-china,18,lhr,oxford,road,2023-07-26,Coach
+2024-07-las-vegas,1,seattle,sea,road,2024-07-03,
+2024-07-las-vegas,2,sea,las,flight,2024-07-03,
+2024-07-las-vegas,3,las,las-vegas,road,2024-07-03,
+2024-07-las-vegas,4,las-vegas,page,road,2024-07-04,
+2024-07-las-vegas,5,page,las-vegas,road,2024-07-04,
+2024-07-las-vegas,6,las-vegas,boulder-city,road,2024-07-07,
+2024-07-las-vegas,7,boulder-city,las,road,2024-07-07,
+2024-07-las-vegas,8,las,sea,flight,2024-07-07,
+2024-07-las-vegas,9,sea,seattle,road,2024-07-07,
+2024-09-olympic,1,seattle,bainbridge-island,ferry,2024-09-01,Car ferry
+2024-09-olympic,2,bainbridge-island,sequim,road,2024-09-01,
+2024-09-olympic,3,sequim,port-angeles,road,2024-09-01,
+2024-09-olympic,4,port-angeles,forks,road,2024-09-02,
+2024-09-olympic,5,forks,seattle,road,2024-09-02,
+2024-12-los-angeles,1,seattle,sea,road,2024-12-18,
+2024-12-los-angeles,2,sea,lax,flight,2024-12-18,
+2024-12-los-angeles,3,lax,los-angeles,road,2024-12-18,
+2024-12-los-angeles,4,los-angeles,lax,road,2024-12-22,
+2024-12-los-angeles,5,lax,sea,flight,2024-12-22,
+2024-12-los-angeles,6,sea,seattle,road,2024-12-22,
+2025-05-25-kingston,1,edmonds,kingston,ferry,2025-05-25,
+2025-08-23-rainier,1,seattle,mount-rainier,road,2025-08-23,
+2025-08-30-rattlesnake,1,seattle,rattlesnake-ledge,road,2025-08-30,
+2025-11-02-pilchuck,1,seattle,mount-pilchuck,road,2025-11-02,
+2025-07-new-york,1,seattle,sea,road,2025-07-10,
+2025-07-new-york,2,sea,jfk,flight,2025-07-10,
+2025-07-new-york,3,jfk,new-york,train,2025-07-10,
+2025-07-new-york,4,new-york,jfk,train,2025-07-14,
+2025-07-new-york,5,jfk,sea,flight,2025-07-14,
+2025-07-new-york,6,sea,seattle,road,2025-07-14,
+2025-12-hawaii,1,seattle,sea,road,2025-12-05,
+2025-12-hawaii,2,sea,koa,flight,2025-12-05,
+2025-12-hawaii,3,koa,kailua-kona,road,2025-12-05,
+2025-12-hawaii,4,kailua-kona,kilauea,road,2025-12-06,
+2025-12-hawaii,5,kilauea,punaluu-beach,road,2025-12-06,
+2025-12-hawaii,6,punaluu-beach,kailua-kona,road,2025-12-06,
+2025-12-hawaii,7,kailua-kona,mauna-kea,road,2025-12-07,
+2025-12-hawaii,8,mauna-kea,kailua-kona,road,2025-12-07,
+2025-12-hawaii,9,kailua-kona,puukohola-heiau-national-historic-site,road,2025-12-08,
+2025-12-hawaii,10,puukohola-heiau-national-historic-site,pololu-valley,road,2025-12-08,
+2025-12-hawaii,11,pololu-valley,hilo,road,2025-12-08,
+2025-12-hawaii,12,hilo,akaka-falls,road,2025-12-10,
+2025-12-hawaii,13,akaka-falls,hilo,road,2025-12-10,
+2025-12-hawaii,14,hilo,ito,road,2025-12-10,
+2025-12-hawaii,15,ito,hnl,flight,2025-12-10,
+2025-12-hawaii,16,hnl,honolulu,road,2025-12-10,
+2025-12-hawaii,17,honolulu,kualoa-ranch,road,2025-12-11,
+2025-12-hawaii,18,kualoa-ranch,honolulu,road,2025-12-11,
+2025-12-hawaii,19,honolulu,ko-olina,road,2025-12-12,
+2025-12-hawaii,20,ko-olina,honolulu,road,2025-12-12,
+2025-12-hawaii,21,honolulu,hnl,road,2025-12-13,
+2025-12-hawaii,22,hnl,sea,flight,2025-12-13,
+2025-12-hawaii,23,sea,seattle,road,2025-12-13,
+2026-01-17-teneriffe,1,seattle,mount-teneriffe,road,2026-01-17,
+2026-04-san-diego,1,seattle,sea,road,2026-04-17,
+2026-04-san-diego,2,sea,san,flight,2026-04-17,
+2026-04-san-diego,3,san,san-diego,road,2026-04-17,
+2026-04-san-diego,4,san-diego,san,road,2026-04-22,
+2026-04-san-diego,5,san,sea,flight,2026-04-22,
+2026-04-san-diego,6,sea,seattle,road,2026-04-22,
+2026-04-25-mount-vernon,1,seattle,mount-vernon,road,2026-04-25,
+2026-05-sacramento,1,seattle,sea,road,2026-05-28,
+2026-05-sacramento,2,sea,smf,flight,2026-05-28,
+2026-05-sacramento,3,smf,davis,road,2026-05-28,
+2026-05-sacramento,4,davis,sacramento,road,2026-05-29,
+2026-05-sacramento,5,sacramento,smf,road,2026-05-29,
+2026-05-sacramento,6,smf,sea,flight,2026-05-29,
+2026-05-sacramento,7,sea,seattle,road,2026-05-29,
+2026-06-21-green-river,1,seattle,green-river-gorge,road,2026-06-21,
+2026-07-new-york,1,seattle,sea,road,2026-07-17,
+2026-07-new-york,2,sea,jfk,flight,2026-07-17,
+2026-07-new-york,3,jfk,new-york,train,2026-07-17,
+2026-07-new-york,4,new-york,jfk,train,2026-07-20,
+2026-07-new-york,5,jfk,sea,flight,2026-07-20,
+2026-07-new-york,6,sea,seattle,road,2026-07-20,
+2026-07-25-vashon,1,seattle,vashon-island,ferry,2026-07-25,Car ferry
+2026-08-china,1,seattle,sea,road,2026-08-06,
+2026-08-china,2,sea,pvg,flight,2026-08-06,
+2026-08-china,3,pvg,shanghai,train,2026-08-06,
+2026-08-china,4,shanghai,pvg,train,2026-08-08,
+2026-08-china,5,pvg,cgo,flight,2026-08-08,
+2026-08-china,6,cgo,zhengzhou,road,2026-08-08,
+2026-08-china,7,zhengzhou,fuzhou,train,2026-08-11,
+2026-08-china,8,fuzhou,luohe,train,2026-08-12,
+2026-08-china,9,luohe,xiping,road,2026-08-12,
+2026-08-china,10,xiping,zhengzhou,road,2026-08-13,
+2026-08-china,11,zhengzhou,shanghai,train,2026-08-20,
+2026-08-china,12,shanghai,pvg,train,2026-08-20,
+2026-08-china,13,pvg,sea,flight,2026-08-20,
+2026-08-china,14,sea,seattle,road,2026-08-20,
+2026-08-boston,1,seattle,sea,road,2026-08-30,
+2026-08-boston,2,sea,bos,flight,2026-08-30,
+2026-08-boston,3,bos,boston,road,2026-08-30,
+2026-08-boston,4,boston,bos,road,2026-09-04,
+2026-08-boston,5,bos,sea,flight,2026-09-04,
+2026-08-boston,6,sea,seattle,road,2026-09-04,
+2026-09-rainier,1,seattle,mount-rainier,road,2026-09-12,
+2026-09-rainier,2,mount-rainier,crystal-mountain,road,2026-09-12,
+2026-09-rainier,3,crystal-mountain,seattle,road,2026-09-13,
+2026-09-yellowstone,1,seattle,sea,road,2026-09-24,
+2026-09-yellowstone,2,sea,bzn,flight,2026-09-24,
+2026-09-yellowstone,3,bzn,bozeman,road,2026-09-24,
+2026-09-yellowstone,4,bozeman,yellowstone,road,2026-09-25,
+2026-09-yellowstone,5,yellowstone,bozeman,road,2026-09-27,
+2026-09-yellowstone,6,bozeman,bzn,road,2026-09-28,
+2026-09-yellowstone,7,bzn,sea,flight,2026-09-28,
+2026-09-yellowstone,8,sea,seattle,road,2026-09-28,
+2026-11-vancouver,1,seattle,vancouver,road,2026-11-26,
+2026-11-vancouver,2,vancouver,seattle,road,2026-11-28,
+2026-12-san-jose,1,seattle,sea,road,2026-12-10,
+2026-12-san-jose,2,sea,sjc,flight,2026-12-10,
+2026-12-san-jose,3,sjc,san-jose,road,2026-12-10,
+2026-12-san-jose,4,san-jose,sjc,road,2026-12-12,
+2026-12-san-jose,5,sjc,sea,flight,2026-12-12,
+2026-12-san-jose,6,sea,seattle,road,2026-12-12,

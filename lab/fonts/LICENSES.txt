@@ -1,0 +1,3 @@
+All fonts in this folder are released under the SIL Open Font License 1.1 (https://openfontlicense.org):
+Jost (Owen Earl), Fraunces (Undercase Type), Inter (Rasmus Andersson), Archivo (Omnibus-Type),
+Source Sans 3 and Source Serif 4 (Adobe), Space Grotesk (Florian Karsten), Barlow Semi Condensed (Jeremy Tribby).

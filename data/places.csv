@@ -1,0 +1,974 @@
+id,type,kind,name_en,name_zh,parent_id,city_id,lat,lng,coord_status
+cn,country,,China,中国,,,,,
+cn-henan,region,,Henan,河南省,cn,,,,
+cn-hebei,region,,Hebei,河北省,cn,,,,
+sanmenxia,locality,,Sanmenxia,三门峡,cn-henan,,34.7732,111.2004,legacy
+zhengzhou,locality,,Zhengzhou,郑州,cn-henan,,34.764,113.684,legacy
+xiping,locality,,Xiping,西平,cn-henan,,33.388,114.022,legacy
+laoting,locality,,Laoting,乐亭,cn-hebei,,39.433333,118.916667,legacy
+shijiazhuang,locality,,Shijiazhuang,石家庄,cn-hebei,,38.0425,114.51,legacy
+tangshan,locality,,Tangshan,唐山,cn-hebei,,39.63,118.18,approx
+shaanzhou-scenic-area,site,scenic,Shaanzhou Scenic Area,陕州风景区,sanmenxia,,34.79212,111.14645,verified
+huanghe-forest-park,site,park,Huanghe Forest Park,黄河森林公园,sanmenxia,,34.79478,111.20146,verified
+yucai-primary-school,site,school,Yucai Primary School,三门峡育才小学,sanmenxia,,34.778246,111.203328,verified
+hebei-science-and-technology-museum,site,museum,Hebei Science and Technology Museum,河北省科学技术馆,shijiazhuang,,38.042,114.52,approx
+cn-jiangsu,region,,Jiangsu,江苏省,cn,,,,
+cn-shanghai,region,,Shanghai,上海市,cn,,,,
+cn-zhejiang,region,,Zhejiang,浙江省,cn,,,,
+cn-hainan,region,,Hainan,海南省,cn,,,,
+cn-beijing,region,,Beijing,北京市,cn,,,,
+nanjing,locality,,Nanjing,南京,cn-jiangsu,,32.060833,118.778889,legacy
+suzhou,locality,,Suzhou,苏州,cn-jiangsu,,31.3,120.619444,legacy
+kunshan,locality,,Kunshan,昆山,cn-jiangsu,,31.39,120.98,approx
+shanghai,locality,,Shanghai,上海,cn-shanghai,,31.2325,121.469167,legacy
+hangzhou,locality,,Hangzhou,杭州,cn-zhejiang,,30.267,120.153,legacy
+sanya,locality,,Sanya,三亚,cn-hainan,,18.253333,109.503611,legacy
+wanning,locality,,Wanning,万宁,cn-hainan,,18.8,110.4,legacy
+qionghai,locality,,Qionghai,琼海,cn-hainan,,19.243056,110.464167,legacy
+beijing,locality,,Beijing,北京,cn-beijing,,39.906667,116.3975,legacy
+xinzheng,locality,,Xinzheng,新郑,cn-henan,,34.3955,113.7406,approx
+purple-mountain-observatory,site,landmark,Purple Mountain Observatory,紫金山天文台,nanjing,,32.067,118.829,approx
+huqiu,site,scenic,Huqiu,虎丘,suzhou,,31.336,120.576,approx
+humble-administrators-garden,site,garden,Humble Administrator's Garden,拙政园,suzhou,,31.324,120.629,approx
+hanshan-temple,site,temple,Hanshan Temple,寒山寺,suzhou,,31.312,120.568,approx
+zhouzhuang,site,town,Zhouzhuang,周庄,kunshan,,31.115,120.848,approx
+oriental-pearl-tower,site,landmark,Oriental Pearl TV Tower,东方明珠电视塔,shanghai,,31.2397,121.4998,approx
+fudan-university,site,campus,Fudan University,复旦大学,shanghai,,31.2976,121.5036,approx
+the-bund,site,landmark,The Bund,外滩,shanghai,,31.24,121.49,approx
+west-lake,site,scenic,West Lake,西湖,hangzhou,,30.243,120.15,approx
+zhejiang-university,site,campus,Zhejiang University,浙江大学,hangzhou,,30.263,120.123,approx
+luhuitou-park,site,park,Luhuitou Park,鹿回头公园,sanya,,18.22,109.52,approx
+tianya-haijiao,site,scenic,Tianya Haijiao,天涯海角,sanya,,18.29,109.35,approx
+nanshan-temple,site,temple,Nanshan Temple,南山寺,sanya,,18.303,109.21,approx
+xinglong-tropical-botanical-garden,site,garden,Xinglong Tropical Botanical Garden,兴隆热带植物园,wanning,,18.735,110.196,approx
+sun-and-moon-bay,site,scenic,Sun and Moon Bay,日月湾,wanning,,18.633,110.21,approx
+boao,site,town,Bo'ao,博鳌镇,qionghai,,19.16,110.585,approx
+chinese-aviation-museum,site,museum,Chinese Aviation Museum,中国航空博物馆,beijing,,40.183,116.36,approx
+erqi-memorial-tower,site,landmark,Erqi Memorial Tower,二七纪念塔,zhengzhou,,34.754,113.665,approx
+henan-museum,site,museum,Henan Museum,河南博物院,zhengzhou,,34.789,113.672,approx
+century-amusement-park,site,park,Century Amusement Park,世纪欢乐园,zhengzhou,,34.73160,113.71450,verified
+cgo,site,airport,CGO - Zhengzhou Xinzheng International Airport,郑州新郑国际机场,xinzheng,,34.5197,113.8409,approx
+syx,site,airport,SYX - Sanya Phoenix International Airport,三亚凤凰国际机场,sanya,,18.3029,109.4122,approx
+cn-guangxi,region,,Guangxi,广西壮族自治区,cn,,,,
+guilin,locality,,Guilin,桂林,cn-guangxi,,25.275,110.296,legacy
+yangshuo,locality,,Yangshuo,阳朔,cn-guangxi,,24.783333,110.5,legacy
+zhoukou,locality,,Zhoukou,周口,cn-henan,,33.6367,114.7014,legacy
+song-county,locality,,Song County,嵩县,cn-henan,,34.1345,112.0856,legacy
+dengfeng,locality,,Dengfeng,登封,cn-henan,,34.455278,113.025278,legacy
+elephant-trunk-hill,site,scenic,Elephant Trunk Hill,象鼻山,guilin,,25.267,110.296,approx
+qixing-park,site,park,Qixing Park,七星公园,guilin,,25.276,110.313,approx
+crown-cave,site,scenic,Crown Cave,冠岩,guilin,,25.06,110.44,approx
+west-street,site,landmark,West Street,西街,yangshuo,,24.777,110.493,approx
+li-river,site,scenic,Li River,漓江,yangshuo,,24.9,110.47,approx
+baiyun-mountain,site,natural,Baiyun Mountain,白云山,song-county,,33.67,111.84,approx
+shaolin-monastery,site,temple,Shaolin Monastery,少林寺,dengfeng,,34.508,112.935,approx
+mount-song,site,natural,Mount Song,嵩山,dengfeng,,34.484,112.95,approx
+sida-foreign-language-primary-school,site,school,Sida Foreign Language Primary School,思达外国语小学,zhengzhou,,34.809049,113.625999,verified
+zhengzhou-foreign-language-middle-school,site,school,Zhengzhou Foreign Language Middle School,郑州外国语中学,zhengzhou,,34.73869,113.61343,verified
+kr,country,,South Korea,韩国,,,,,
+kr-incheon,region,,Incheon,仁川,kr,,,,
+incheon,locality,,Incheon,仁川,kr-incheon,,37.483333,126.633333,legacy
+us,country,,United States,美国,,,,,
+us-ca,region,,California,加利福尼亚州,us,,,,
+us-dc,region,,District of Columbia,华盛顿哥伦比亚特区,us,,,,
+us-va,region,,Virginia,弗吉尼亚州,us,,,,
+us-pa,region,,Pennsylvania,宾夕法尼亚州,us,,,,
+us-ny,region,,New York,纽约州,us,,,,
+us-ma,region,,Massachusetts,马萨诸塞州,us,,,,
+us-ct,region,,Connecticut,康涅狄格州,us,,,,
+los-angeles,locality,,Los Angeles,洛杉矶,us-ca,,34.05,-118.25,legacy
+pomona,locality,,Pomona,波莫纳,us-ca,los-angeles,34.055,-117.75,approx
+anaheim,locality,,Anaheim,阿纳海姆,us-ca,los-angeles,33.836111,-117.889722,legacy
+santa-monica,locality,,Santa Monica,圣莫尼卡,us-ca,los-angeles,34.02,-118.49,approx
+san-bernardino,locality,,San Bernardino,圣贝纳迪诺,us-ca,,34.104167,-117.292222,legacy
+san-diego,locality,,San Diego,圣迭戈,us-ca,,32.715,-117.1625,legacy
+washington-dc,locality,,Washington DC,华盛顿,us-dc,,38.904722,-77.016389,legacy
+philadelphia,locality,,Philadelphia,费城,us-pa,,39.9528,-75.1636,legacy
+niagara-falls-ny,locality,,Niagara Falls,尼亚加拉瀑布城,us-ny,,43.1,-79.016667,legacy
+boston,locality,,Boston,波士顿,us-ma,,42.360833,-71.057778,legacy
+cambridge-ma,locality,,Cambridge,剑桥,us-ma,boston,42.373611,-71.110556,legacy
+new-haven,locality,,New Haven,纽黑文,us-ct,,41.3083,-72.925,legacy
+new-york,locality,,New York,纽约,us-ny,,40.7128,-74.0061,legacy
+pek,site,airport,PEK - Beijing Capital International Airport,北京首都国际机场,beijing,,40.0799,116.6031,approx
+icn,site,airport,ICN - Incheon International Airport,仁川国际机场,incheon,,37.4602,126.4407,approx
+lax,site,airport,LAX - Los Angeles International Airport,洛杉矶国际机场,los-angeles,,33.9416,-118.4085,approx
+iad,site,airport,IAD - Washington Dulles International Airport,华盛顿杜勒斯国际机场,us-va,,38.9531,-77.4565,approx
+jfk,site,airport,JFK - John F. Kennedy International Airport,约翰·肯尼迪国际机场,new-york,,40.6413,-73.7781,approx
+olympic-green,site,landmark,Olympic Green,奥林匹克公园,beijing,,39.993,116.3965,approx
+military-museum,site,museum,Military Museum of the Chinese People's Revolution,中国人民革命军事博物馆,beijing,,39.908,116.324,approx
+csu-san-bernardino,site,campus,"California State University, San Bernardino",加州州立大学圣贝纳迪诺分校,san-bernardino,,34.182,-117.324,approx
+cal-poly-pomona,site,campus,"California State Polytechnic University, Pomona",加州州立理工大学波莫纳分校,pomona,,34.0565,-117.8215,approx
+santa-monica-pier,site,landmark,Santa Monica Pier,圣莫尼卡码头,santa-monica,,34.01,-118.496,approx
+getty-center,site,museum,Getty Center,盖蒂中心,los-angeles,,34.078,-118.4741,approx
+walt-disney-concert-hall,site,landmark,Walt Disney Concert Hall,华特·迪士尼音乐厅,los-angeles,,34.0553,-118.2498,approx
+hollywood-walk-of-fame,site,landmark,Hollywood Walk of Fame,好莱坞星光大道,los-angeles,,34.1016,-118.3267,approx
+universal-studios-hollywood,site,park,Universal Studios Hollywood,好莱坞环球影城,los-angeles,,34.1381,-118.3534,approx
+unconditional-surrender-statue,site,landmark,Unconditional Surrender Statue,无条件投降雕像,san-diego,,32.7133,-117.175,approx
+disneyland,site,park,Disneyland,迪士尼乐园,anaheim,,33.8121,-117.919,approx
+national-air-and-space-museum,site,museum,National Air and Space Museum,国家航空和航天博物馆,washington-dc,,38.8882,-77.0199,approx
+washington-monument,site,landmark,Washington Monument,华盛顿纪念碑,washington-dc,,38.8895,-77.0353,approx
+lincoln-memorial,site,landmark,Lincoln Memorial,林肯纪念堂,washington-dc,,38.8893,-77.0502,approx
+white-house,site,landmark,White House,白宫,washington-dc,,38.8977,-77.0365,approx
+us-capitol,site,landmark,United States Capitol,美国国会大厦,washington-dc,,38.8899,-77.0091,approx
+independence-hall,site,landmark,Independence Hall,美国独立纪念馆,philadelphia,,39.9489,-75.15,approx
+niagara-falls,site,natural,Niagara Falls,尼亚加拉瀑布,niagara-falls-ny,,43.083,-79.074,approx
+harvard-university,site,campus,Harvard University,哈佛大学,cambridge-ma,,42.3744,-71.1169,approx
+mit,site,campus,Massachusetts Institute of Technology,麻省理工学院,cambridge-ma,,42.3601,-71.0942,approx
+yale-university,site,campus,Yale University,耶鲁大学,new-haven,,41.3111,-72.9267,approx
+statue-of-liberty,site,landmark,Statue of Liberty,自由女神像,new-york,,40.6892,-74.0445,approx
+times-square,site,landmark,Times Square,时代广场,new-york,,40.758,-73.9855,approx
+brooklyn-bridge,site,landmark,Brooklyn Bridge,布鲁克林大桥,new-york,,40.7061,-73.9969,approx
+fifth-avenue,site,landmark,Fifth Avenue,第五大道,new-york,,40.7616,-73.9747,approx
+wall-street,site,landmark,Wall Street,华尔街,new-york,,40.7069,-74.0113,approx
+un-headquarters,site,landmark,Headquarters of the United Nations,联合国总部大楼,new-york,,40.7489,-73.968,approx
+cn-shandong,region,,Shandong,山东省,cn,,,,
+cn-liaoning,region,,Liaoning,辽宁省,cn,,,,
+kaifeng,locality,,Kaifeng,开封,cn-henan,,34.795,114.345,legacy
+qingdao,locality,,Qingdao,青岛,cn-shandong,,36.0669,120.3827,legacy
+yantai,locality,,Yantai,烟台,cn-shandong,,37.4646,121.4478,legacy
+weihai,locality,,Weihai,威海,cn-shandong,,37.5133,122.1205,legacy
+dalian,locality,,Dalian,大连,cn-liaoning,,38.9,121.6,legacy
+dlc,site,airport,DLC - Dalian Zhoushuizi International Airport,大连周水子国际机场,dalian,,38.9657,121.5386,approx
+millennium-city-park,site,park,Millennium City Park,清明上河园,kaifeng,,34.812,114.339,approx
+longting-park,site,park,Longting Park,龙亭公园,kaifeng,,34.809,114.348,approx
+kaifengfu,site,landmark,Kaifengfu,开封府,kaifeng,,34.789,114.342,approx
+henan-university,site,campus,Henan University,河南大学,kaifeng,,34.817,114.366,approx
+may-fourth-square,site,landmark,May Fourth Square,五四广场,qingdao,,36.062,120.385,approx
+signal-hill-park,site,park,Signal Hill Park,信号山公园,qingdao,,36.068,120.334,approx
+badaguan,site,landmark,Badaguan,八大关,qingdao,,36.052,120.35,approx
+qingdao-aquarium,site,museum,Qingdao Aquarium,青岛水族馆,qingdao,,36.056,120.336,approx
+qingdao-sailing-centre,site,landmark,Qingdao International Sailing Centre,青岛奥林匹克帆船中心,qingdao,,36.058,120.395,approx
+mount-lao,site,natural,Mount Lao,崂山,qingdao,,36.19,120.61,approx
+penglaige,site,landmark,Penglaige,蓬莱阁,yantai,,37.825,120.75,approx
+liugong-island,site,natural,Liugong Island,刘公岛,weihai,,37.503,122.182,approx
+xinghai-square,site,landmark,Xinghai Square,星海广场,dalian,,38.879,121.583,approx
+lushunkou,site,landmark,Lüshunkou,旅顺口,dalian,,38.81,121.26,approx
+china-science-and-technology-museum,site,museum,China Science and Technology Museum,中国科学技术馆,beijing,,40.005,116.398,approx
+tsinghua-university,site,campus,Tsinghua University,清华大学,beijing,,40.0,116.326,approx
+juyong-pass-great-wall,site,landmark,Juyong Pass Great Wall,居庸关长城,beijing,,40.288,116.068,approx
+tiananmen-square,site,landmark,Tiananmen Square,天安门广场,beijing,,39.904,116.3915,approx
+summer-palace,site,landmark,Summer Palace,颐和园,beijing,,39.999,116.275,approx
+henan-geological-museum,site,museum,Henan Geological Museum,河南地质博物馆,zhengzhou,,34.77,113.73,approx
+shang-relic-park,site,landmark,Shang Relic Park,商代遗址,zhengzhou,,34.747,113.68,approx
+zhengzhou-foreign-language-school,site,school,Zhengzhou Foreign Language School,郑州外国语学校,zhengzhou,,34.81655,113.55658,verified
+au,country,,Australia,澳大利亚,,,,,
+nz,country,,New Zealand,新西兰,,,,,
+hk,country,,Hong Kong SAR,香港,,,,,
+mo,country,,Macau SAR,澳门,,,,,
+au-vic,region,,Victoria,维多利亚州,au,,,,
+au-qld,region,,Queensland,昆士兰州,au,,,,
+au-nsw,region,,New South Wales,新南威尔士州,au,,,,
+nz-auckland,region,,Auckland,奥克兰大区,nz,,,,
+nz-bay-of-plenty,region,,Bay of Plenty,丰盛湾大区,nz,,,,
+cn-guangdong,region,,Guangdong,广东省,cn,,,,
+jinan,locality,,Jinan,济南,cn-shandong,,36.6702,117.0207,legacy
+guangzhou,locality,,Guangzhou,广州,cn-guangdong,,23.13,113.26,legacy
+shenzhen,locality,,Shenzhen,深圳,cn-guangdong,,22.546667,114.054444,legacy
+melbourne,locality,,Melbourne,墨尔本,au-vic,,-37.814167,144.963056,legacy
+gold-coast,locality,,Gold Coast,黄金海岸,au-qld,,-27.9983,153.3344,legacy
+brisbane,locality,,Brisbane,布里斯班,au-qld,,-27.467778,153.028056,legacy
+sydney,locality,,Sydney,悉尼,au-nsw,,-33.867778,151.21,legacy
+auckland,locality,,Auckland,奥克兰,nz-auckland,,-36.8492,174.7653,legacy
+rotorua,locality,,Rotorua,罗托鲁瓦,nz-bay-of-plenty,,-38.137778,176.251389,legacy
+hong-kong,locality,,Hong Kong,香港,hk,,22.3,114.17,approx
+macau,locality,,Macau,澳门,mo,,22.195833,113.541389,legacy
+blue-mountains,area,natural,Blue Mountains,蓝山,au-nsw,,-33.72,150.31,approx
+three-sisters,site,natural,Three Sisters,三姐妹峰,blue-mountains,,-33.732,150.312,approx
+little-song-city,site,landmark,Little Song City,汴梁小宋城,kaifeng,,34.795,114.3,approx
+baotu-spring,site,scenic,Baotu Spring,趵突泉,jinan,,36.661,117.016,approx
+daming-lake,site,scenic,Daming Lake,大明湖,jinan,,36.675,117.023,approx
+can,site,airport,CAN - Guangzhou Baiyun International Airport,广州白云国际机场,guangzhou,,23.3924,113.2988,approx
+mel,site,airport,MEL - Melbourne Airport,墨尔本机场,melbourne,,-37.669,144.841,approx
+ool,site,airport,OOL - Gold Coast Airport,黄金海岸机场,gold-coast,,-28.1644,153.5047,approx
+akl,site,airport,AKL - Auckland Airport,奥克兰机场,auckland,,-37.0082,174.785,approx
+syd,site,airport,SYD - Sydney Kingsford Smith Airport,悉尼金斯福德·史密斯机场,sydney,,-33.9399,151.1753,approx
+hkg,site,airport,HKG - Hong Kong International Airport,香港国际机场,hong-kong,,22.308,113.9185,approx
+st-pauls-cathedral-melbourne,site,landmark,St Paul's Cathedral,圣保罗座堂,melbourne,,-37.817,144.9677,approx
+royal-botanic-gardens-victoria,site,garden,Royal Botanic Gardens Victoria,维多利亚皇家植物园,melbourne,,-37.8304,144.9796,approx
+federation-square,site,landmark,Federation Square,联邦广场,melbourne,,-37.818,144.9691,approx
+national-gallery-of-victoria,site,museum,National Gallery of Victoria,维多利亚国立美术馆,melbourne,,-37.8226,144.9689,approx
+brisbane-city-hall,site,landmark,Brisbane City Hall,布里斯班市政厅,brisbane,,-27.4689,153.0235,approx
+story-bridge,site,landmark,Story Bridge,故事桥,brisbane,,-27.4636,153.0358,approx
+south-bank-parklands,site,park,South Bank Parklands,南岸公园,brisbane,,-27.478,153.022,approx
+paradise-country,site,park,Paradise Country,天堂农庄,gold-coast,,-27.908,153.313,approx
+warner-bros-movie-world,site,park,Warner Bros. Movie World,华纳兄弟电影世界,gold-coast,,-27.907,153.312,approx
+maungawhau,site,natural,Maungawhau,伊甸山,auckland,,-36.877,174.764,approx
+auckland-war-memorial-museum,site,museum,Auckland War Memorial Museum,奥克兰战争纪念博物馆,auckland,,-36.8604,174.7778,approx
+auckland-botanic-gardens,site,garden,Auckland Botanic Gardens,奥克兰植物园,auckland,,-37.011,174.908,approx
+whakarewarewa,site,scenic,Whakarewarewa,华卡雷瓦雷瓦,rotorua,,-38.162,176.256,approx
+nz-maori-arts-and-crafts-institute,site,museum,New Zealand Māori Arts and Crafts Institute,新西兰毛利文化艺术中心,rotorua,,-38.163,176.252,approx
+redwoods-forest,site,natural,Redwoods Forest,华卡雷瓦雷瓦红杉林,rotorua,,-38.156,176.274,approx
+agrodome,site,park,Agrodome,爱歌多牧场,rotorua,,-38.08,176.212,approx
+sydney-opera-house,site,landmark,Sydney Opera House,悉尼歌剧院,sydney,,-33.8568,151.2153,approx
+sydney-harbour-bridge,site,landmark,Sydney Harbour Bridge,悉尼海港大桥,sydney,,-33.8523,151.2108,approx
+st-marys-cathedral-sydney,site,landmark,St Mary's Cathedral,圣母主教座堂,sydney,,-33.8712,151.2133,approx
+university-of-sydney,site,campus,University of Sydney,悉尼大学,sydney,,-33.8886,151.1873,approx
+bondi-beach,site,natural,Bondi Beach,邦代海滩,sydney,,-33.8908,151.2743,approx
+sydney-fish-market,site,landmark,Sydney Fish Market,悉尼鱼市场,sydney,,-33.873,151.192,approx
+sydney-olympic-park,site,landmark,Sydney Olympic Park,悉尼奥林匹克公园,sydney,,-33.8474,151.0634,approx
+hong-kong-polytechnic-university,site,campus,Hong Kong Polytechnic University,香港理工大学,hong-kong,,22.3046,114.1796,approx
+hong-kong-stadium,site,stadium,Hong Kong Stadium,香港大球场,hong-kong,,22.2727,114.1885,approx
+victoria-harbour,site,scenic,Victoria Harbour,维多利亚港,hong-kong,,22.29,114.17,approx
+golden-bauhinia-square,site,landmark,Golden Bauhinia Square,金紫荆广场,hong-kong,,22.2843,114.1737,approx
+ocean-park,site,park,Ocean Park Hong Kong,香港海洋公园,hong-kong,,22.2467,114.1757,approx
+victoria-peak,site,natural,Victoria Peak,太平山,hong-kong,,22.2759,114.1455,approx
+clock-tower,site,landmark,Clock Tower,前九广铁路钟楼,hong-kong,,22.2935,114.1694,approx
+sai-kung-east-country-park,site,natural,Sai Kung East Country Park,西贡东郊野公园,hong-kong,,22.4,114.35,approx
+cuhk,site,campus,Chinese University of Hong Kong,香港中文大学,hong-kong,,22.4196,114.2068,approx
+lan-kwai-fong,site,landmark,Lan Kwai Fong,兰桂坊,hong-kong,,22.281,114.1557,approx
+ruins-of-saint-pauls,site,landmark,Ruins of Saint Paul's,大三巴牌坊,macau,,22.1975,113.5409,approx
+macau-tower,site,landmark,Macau Tower Convention and Entertainment Center,澳门旅游塔会展娱乐中心,macau,,22.1798,113.5368,approx
+venetian-macao,site,landmark,The Venetian Macao,澳门威尼斯人,macau,,22.148,113.559,approx
+ae,country,,United Arab Emirates,阿拉伯联合酋长国,,,,,
+ae-dubai,region,,Dubai,迪拜酋长国,ae,,,,
+dubai,locality,,Dubai,迪拜,ae-dubai,,25.204722,55.270833,legacy
+dxb,site,airport,DXB - Dubai International Airport,迪拜国际机场,dubai,,25.2532,55.3657,approx
+gr,country,,Greece,希腊,,,,,
+gr-attica,region,,Attica,阿提卡大区,gr,,,,
+athens,locality,,Athens,雅典,gr-attica,,37.984167,23.728056,legacy
+ath,site,airport,ATH - Athens International Airport Eleftherios Venizelos,雅典国际机场,athens,,37.9364,23.9445,approx
+gr-south-aegean,region,,South Aegean,南爱琴大区,gr,,,,
+santorini,locality,,Santorini,圣托里尼,gr-south-aegean,,36.415,25.4325,legacy
+jtr,site,airport,JTR - Santorini International Airport,圣托里尼机场,santorini,,36.3992,25.4793,approx
+it,country,,Italy,意大利,,,,,
+it-lazio,region,,Lazio,拉齐奥大区,it,,,,
+rome,locality,,Rome,罗马,it-lazio,,41.893333,12.482778,legacy
+fco,site,airport,FCO - Rome Fiumicino Airport,罗马菲乌米奇诺机场,rome,,41.8003,12.2389,approx
+va,country,,Vatican City,梵蒂冈,,,,,
+vatican-city,locality,,Vatican City,梵蒂冈,va,,41.9025,12.4525,legacy
+it-tuscany,region,,Tuscany,托斯卡纳大区,it,,,,
+pisa,locality,,Pisa,比萨,it-tuscany,,43.716667,10.4,legacy
+florence,locality,,Florence,佛罗伦萨,it-tuscany,,43.771389,11.254167,legacy
+it-lombardy,region,,Lombardy,伦巴第大区,it,,,,
+milan,locality,,Milan,米兰,it-lombardy,,45.466944,9.19,legacy
+it-veneto,region,,Veneto,威尼托大区,it,,,,
+venice,locality,,Venice,威尼斯,it-veneto,,45.4375,12.335833,legacy
+vce,site,airport,VCE - Venice Marco Polo Airport,威尼斯马可·波罗机场,venice,,45.5053,12.3519,approx
+es,country,,Spain,西班牙,,,,,
+es-catalonia,region,,Catalonia,加泰罗尼亚自治区,es,,,,
+barcelona,locality,,Barcelona,巴塞罗那,es-catalonia,,41.383333,2.183333,legacy
+bcn,site,airport,BCN - Josep Tarradellas Barcelona–El Prat Airport,巴塞罗那埃尔普拉特机场,barcelona,,41.2974,2.0833,approx
+es-madrid,region,,Madrid,马德里自治区,es,,,,
+madrid,locality,,Madrid,马德里,es-madrid,,40.4169,-3.7033,legacy
+es-andalusia,region,,Andalusia,安达卢西亚自治区,es,,,,
+granada,locality,,Granada,格拉纳达,es-andalusia,,37.175,-3.6,legacy
+malaga,locality,,Málaga,马拉加,es-andalusia,,36.719444,-4.42,legacy
+agp,site,airport,AGP - Málaga–Costa del Sol Airport,马拉加太阳海岸机场,malaga,,36.6749,-4.4991,approx
+pt,country,,Portugal,葡萄牙,,,,,
+pt-lisbon,region,,Lisbon,里斯本区,pt,,,,
+lisbon,locality,,Lisbon,里斯本,pt-lisbon,,38.725278,-9.15,legacy
+lis,site,airport,LIS - Humberto Delgado Airport,温贝托·德尔加多机场,lisbon,,38.7742,-9.1342,approx
+sintra,locality,,Sintra,辛特拉,pt-lisbon,,38.799167,-9.388333,legacy
+tr,country,,Türkiye,土耳其,,,,,
+tr-istanbul,region,,Istanbul,伊斯坦布尔省,tr,,,,
+istanbul,locality,,Istanbul,伊斯坦布尔,tr-istanbul,,41.013611,28.955,legacy
+isl,site,airport,ISL - Atatürk Airport,阿塔图尔克机场,istanbul,,40.9769,28.8146,approx
+cn-fujian,region,,Fujian,福建省,cn,,,,
+fuzhou,locality,,Fuzhou,福州,cn-fujian,,26.0743,119.2964,legacy
+foc,site,airport,FOC - Fuzhou Changle International Airport,福州长乐国际机场,fuzhou,,25.9351,119.6633,approx
+acropolis,site,landmark,Acropolis,雅典卫城,athens,,37.9715,23.7257,approx
+ancient-agora,site,landmark,Ancient Agora,古市集,athens,,37.975,23.722,approx
+roman-agora,site,landmark,Roman Agora,罗马市集,athens,,37.9743,23.7255,approx
+panathenaic-stadium,site,stadium,Panathenaic Stadium,帕那辛纳克体育场,athens,,37.9683,23.7411,approx
+national-garden,site,park,National Garden,雅典国立花园,athens,,37.973,23.737,approx
+oia,site,landmark,Oia,伊亚,santorini,,36.4618,25.3753,approx
+colosseum,site,landmark,Colosseum,罗马斗兽场,rome,,41.8902,12.4922,approx
+roman-forum,site,landmark,Roman Forum,古罗马广场,rome,,41.8925,12.4853,approx
+piazza-navona,site,landmark,Piazza Navona,纳沃纳广场,rome,,41.8992,12.4731,approx
+bocca-della-verita,site,landmark,Bocca della Verità,真理之口,rome,,41.8881,12.4814,approx
+pantheon,site,landmark,Pantheon,万神庙,rome,,41.8986,12.4769,approx
+trevi-fountain,site,landmark,Trevi Fountain,特雷维喷泉,rome,,41.9009,12.4833,approx
+vatican-museums,site,museum,Vatican Museums,梵蒂冈博物馆,vatican-city,,41.9065,12.4536,approx
+st-peter-s-basilica,site,religious,St. Peter's Basilica,圣伯多禄大殿,vatican-city,,41.9022,12.4539,approx
+leaning-tower-of-pisa,site,landmark,Leaning Tower of Pisa,比萨斜塔,pisa,,43.723,10.3966,approx
+pisa-cathedral,site,religious,Pisa Cathedral,比萨主教座堂,pisa,,43.7233,10.3958,approx
+uffizi-gallery,site,museum,Uffizi Gallery,乌菲齐美术馆,florence,,43.7687,11.2553,approx
+cathedral-of-saint-mary-of-the-flower,site,religious,Cathedral of Saint Mary of the Flower,圣母百花大教堂,florence,,43.7731,11.256,approx
+piazzale-michelangelo,site,landmark,Piazzale Michelangelo,米开朗基罗广场,florence,,43.7629,11.265,approx
+palazzo-pitti,site,landmark,Palazzo Pitti,碧提宫,florence,,43.7652,11.25,approx
+piazza-della-signoria,site,landmark,Piazza della Signoria,领主广场,florence,,43.7696,11.2558,approx
+ponte-vecchio,site,landmark,Ponte Vecchio,老桥,florence,,43.768,11.2531,approx
+basilica-di-santa-croce,site,religious,Basilica di Santa Croce,圣十字圣殿,florence,,43.7686,11.2622,approx
+expo-2015,site,landmark,Expo 2015,2015世界博览会,milan,,45.519,9.101,approx
+stadio-giuseppe-meazza,site,stadium,Stadio Giuseppe Meazza,朱塞佩·梅阿查球场,milan,,45.4781,9.124,approx
+casa-milan,site,landmark,Casa Milan,米兰之家,milan,,45.486,9.15,approx
+milan-cathedral,site,religious,Milan Cathedral,米兰主教座堂,milan,,45.4642,9.1916,approx
+galleria-vittorio-emanuele-ii,site,museum,Galleria Vittorio Emanuele II,埃马努埃莱二世拱廊街,milan,,45.4658,9.19,approx
+la-scala,site,landmark,La Scala,斯卡拉大剧院,milan,,45.4674,9.1895,approx
+sforza-castle,site,landmark,Sforza Castle,斯福尔扎城堡,milan,,45.4705,9.1793,approx
+grand-canal,site,landmark,Grand Canal,大运河,venice,,45.437,12.329,approx
+piazza-san-marco,site,landmark,Piazza San Marco,圣马可广场,venice,,45.434,12.338,approx
+rialto-bridge,site,landmark,Rialto Bridge,里阿尔托桥,venice,,45.438,12.3359,approx
+bridge-of-sighs,site,landmark,Bridge of Sighs,叹息桥,venice,,45.434,12.3409,approx
+doge-s-palace,site,landmark,Doge's Palace,威尼斯总督府,venice,,45.4337,12.3404,approx
+camp-nou,site,stadium,Camp Nou,诺坎普球场,barcelona,,41.3809,2.1228,approx
+montjuic,site,landmark,Montjuïc,蒙锥克山,barcelona,,41.364,2.165,approx
+poble-espanyol,site,landmark,Poble Espanyol,小西班牙,barcelona,,41.369,2.148,approx
+palau-nacional,site,landmark,Palau Nacional,国家宫,barcelona,,41.3685,2.1533,approx
+la-rambla,site,landmark,La Rambla,兰布拉大道,barcelona,,41.381,2.173,approx
+cathedral-of-the-holy-cross-and-saint-eulalia,site,religious,Cathedral of the Holy Cross and Saint Eulalia,巴塞罗那主教座堂,barcelona,,41.384,2.1762,approx
+casa-batllo,site,landmark,Casa Batlló,巴特略之家,barcelona,,41.3917,2.1649,approx
+casa-mila,site,landmark,Casa Milà,米拉之家,barcelona,,41.3953,2.1619,approx
+sagrada-familia,site,landmark,Sagrada Família,圣家堂,barcelona,,41.4036,2.1744,approx
+park-guell,site,park,Park Güell,桂尔公园,barcelona,,41.4145,2.1527,approx
+bernabeu,site,stadium,Bernabéu,伯纳乌球场,madrid,,40.4531,-3.6883,approx
+puerta-del-sol,site,landmark,Puerta del Sol,太阳门广场,madrid,,40.4168,-3.7038,approx
+museo-del-prado,site,museum,Museo del Prado,普拉多博物馆,madrid,,40.4138,-3.6921,approx
+royal-palace-of-madrid,site,landmark,Royal Palace of Madrid,马德里王宫,madrid,,40.418,-3.7143,approx
+albaicin,site,landmark,Albaicín,阿尔拜辛,granada,,37.181,-3.593,approx
+alhambra,site,landmark,Alhambra,阿尔罕布拉宫,granada,,37.1761,-3.5881,approx
+alcazaba,site,landmark,Alcazaba,马拉加城堡,malaga,,36.7213,-4.4158,approx
+costa-del-sol,site,landmark,Costa del Sol,太阳海岸,malaga,,36.6,-4.52,approx
+rossio,site,landmark,Rossio,罗西乌广场,lisbon,,38.7139,-9.1394,approx
+ascensor-da-gloria,site,landmark,Ascensor da Glória,荣耀升降机,lisbon,,38.7157,-9.1437,approx
+belem-tower,site,landmark,Belém Tower,贝伦塔,lisbon,,38.6916,-9.216,approx
+jeronimos-monastery,site,religious,Jerónimos Monastery,热罗尼莫斯修道院,lisbon,,38.6979,-9.2068,approx
+monument-of-the-discoveries,site,landmark,Monument of the Discoveries,发现者纪念碑,lisbon,,38.6936,-9.2057,approx
+cabo-da-roca,site,natural,Cabo da Roca,罗卡角,sintra,,38.7804,-9.4989,approx
+sintra-national-palace,site,landmark,Sintra National Palace,辛特拉宫,sintra,,38.7976,-9.3906,approx
+quinta-da-regaleira,site,landmark,Quinta da Regaleira,雷加莱拉庄园,sintra,,38.7963,-9.3961,approx
+pena-palace,site,landmark,Pena Palace,佩纳宫,sintra,,38.7876,-9.3906,approx
+th,country,,Thailand,泰国,,,,,
+th-bangkok,region,,Bangkok,曼谷特别直辖市,th,,,,
+bangkok,locality,,Bangkok,曼谷,th-bangkok,,13.7525,100.494167,legacy
+dmk,site,airport,DMK - Don Mueang International Airport,廊曼国际机场,bangkok,,13.9126,100.6068,approx
+th-phra-nakhon-si-ayutthaya,region,,Phra Nakhon Si Ayutthaya,大城府,th,,,,
+phra-nakhon-si-ayutthaya,locality,,Phra Nakhon Si Ayutthaya,大城,th-phra-nakhon-si-ayutthaya,,14.347778,100.560556,legacy
+th-krabi,region,,Krabi,甲米府,th,,,,
+krabi,locality,,Krabi,甲米,th-krabi,,8.059167,98.918889,legacy
+kbv,site,airport,KBV - Krabi International Airport,甲米国际机场,krabi,,8.0992,98.9862,approx
+th-chiang-mai,region,,Chiang Mai,清迈府,th,,,,
+chiang-mai,locality,,Chiang Mai,清迈,th-chiang-mai,,18.795278,98.998611,legacy
+cnx,site,airport,CNX - Chiang Mai International Airport,清迈国际机场,chiang-mai,,18.7668,98.9626,approx
+th-chiang-rai,region,,Chiang Rai,清莱府,th,,,,
+chiang-rai,locality,,Chiang Rai,清莱,th-chiang-rai,,19.909444,99.8275,legacy
+jim-thompson-house,site,landmark,Jim Thompson House,汤普生博物馆,bangkok,,13.7492,100.5283,approx
+wat-yai-chai-mongkhon,site,religious,Wat Yai Chai Mongkhon,差蒙空寺,phra-nakhon-si-ayutthaya,,14.3455,100.5925,approx
+wat-lokayasutharam,site,religious,Wat Lokayasutharam,罗卡雅苏塔寺,phra-nakhon-si-ayutthaya,,14.3555,100.5522,approx
+wat-mahathat,site,religious,Wat Mahathat,玛哈泰寺,phra-nakhon-si-ayutthaya,,14.357,100.5675,approx
+khao-san-road,site,landmark,Khao San Road,考山路,bangkok,,13.7589,100.4971,approx
+grand-palace,site,landmark,Grand Palace,大皇宫,bangkok,,13.75,100.4913,approx
+chulalongkorn-university,site,campus,Chulalongkorn University,朱拉隆功大学,bangkok,,13.7384,100.5321,approx
+ananta-samakhom-throne-hall,site,landmark,Ananta Samakhom Throne Hall,阿南达沙玛空皇家御会馆,bangkok,,13.7717,100.5132,approx
+tiger-cave-temple,site,religious,Tiger Cave Temple,虎窟寺,krabi,,8.126,98.924,approx
+railay-beach,site,natural,Railay Beach,莱莉海滩,krabi,,8.012,98.838,approx
+phi-phi-islands,site,natural,Phi Phi Islands,披披群岛,krabi,,7.7407,98.7784,approx
+bhubing-palace,site,landmark,Bhubing Palace,蒲屏皇宫,chiang-mai,,18.8046,98.899,approx
+wat-phra-that-doi-suthep,site,religious,Wat Phra That Doi Suthep,双龙寺,chiang-mai,,18.8049,98.9216,approx
+wat-phan-tao,site,religious,Wat Phan Tao,盼道寺,chiang-mai,,18.7877,98.9879,approx
+wat-chedi-luang,site,religious,Wat Chedi Luang,契迪龙寺,chiang-mai,,18.787,98.9865,approx
+wat-rong-khun,site,religious,Wat Rong Khun,白龙寺,chiang-rai,,19.8242,99.7633,approx
+baan-dam-museum,site,museum,Baan Dam Museum,黑屋博物馆,chiang-rai,,19.992,99.86,approx
+yuexiushan-stadium,site,stadium,Yuexiushan Stadium,越秀山体育场,guangzhou,,23.14,113.262,approx
+yuexiu-park,site,park,Yuexiu Park,越秀公园,guangzhou,,23.141,113.266,approx
+shamian,site,landmark,Shamian,沙面,guangzhou,,23.107,113.244,approx
+sacred-heart-cathedral,site,religious,Sacred Heart Cathedral,石室圣心大教堂,guangzhou,,23.115,113.259,approx
+canton-tower,site,landmark,Canton Tower,广州塔,guangzhou,,23.1065,113.3245,approx
+sun-yat-sen-university,site,campus,Sun Yat-sen University,中山大学,guangzhou,,23.0965,113.2988,approx
+tianhe-stadium,site,stadium,Tianhe Stadium,天河体育场,guangzhou,,23.138,113.324,approx
+sanfang-qixiang,site,landmark,Sanfang Qixiang,三坊七巷,fuzhou,,26.086,119.294,approx
+fujian-museum,site,museum,Fujian Museum,福建博物院,fuzhou,,26.096,119.285,approx
+happy-valley-shenzhen,site,park,Happy Valley Shenzhen,深圳欢乐谷,shenzhen,,22.54,113.981,approx
+bao-an-stadium,site,stadium,Bao'an Stadium,宝安体育场,shenzhen,,22.563,113.883,approx
+hanghai-stadium,site,stadium,Hanghai Stadium,航海体育场,zhengzhou,,34.719,113.679,approx
+zhengzhou-university,site,campus,Zhengzhou University,郑州大学,zhengzhou,,34.817,113.536,approx
+kowloon-walled-city-park,site,park,Kowloon Walled City Park,九龙寨城公园,hong-kong,,22.332,114.19,approx
+hong-kong-central-library,site,landmark,Hong Kong Central Library,香港中央图书馆,hong-kong,,22.28,114.189,approx
+tung-choi-street,site,landmark,Tung Choi Street,通菜街,hong-kong,,22.319,114.1705,approx
+stanley,site,landmark,Stanley,赤柱,hong-kong,,22.218,114.212,approx
+university-of-hong-kong,site,campus,University of Hong Kong,香港大学,hong-kong,,22.283,114.1371,approx
+city-university-of-hong-kong,site,campus,City University of Hong Kong,香港城市大学,hong-kong,,22.337,114.173,approx
+hong-kong-university-of-science-and-technology,site,campus,Hong Kong University of Science and Technology,香港科技大学,hong-kong,,22.3364,114.2655,approx
+mong-kok-stadium,site,stadium,Mong Kok Stadium,旺角大球场,hong-kong,,22.326,114.173,approx
+xiamen,locality,,Xiamen,厦门,cn-fujian,,24.4796,118.0889,legacy
+cn-anhui,region,,Anhui,安徽省,cn,,,,
+huangshan,locality,,Huangshan,黄山,cn-anhui,,29.7149,118.3376,legacy
+yi-county,locality,,Yi County,黟县,cn-anhui,,29.9248,117.9384,legacy
+she-county,locality,,She County,歙县,cn-anhui,,29.8613,118.4154,legacy
+jiashan,locality,,Jiashan,嘉善,cn-zhejiang,,30.831,120.926,legacy
+cn-tianjin,region,,Tianjin,天津市,cn,,,,
+tianjin,locality,,Tianjin,天津,cn-tianjin,,39.1336,117.2054,legacy
+cn-shaanxi,region,,Shaanxi,陕西省,cn,,,,
+xi-an,locality,,Xi'an,西安,cn-shaanxi,,34.261111,108.942222,legacy
+xianyang,locality,,Xianyang,咸阳,cn-shaanxi,,34.3299,108.7088,legacy
+cn-sichuan,region,,Sichuan,四川省,cn,,,,
+chengdu,locality,,Chengdu,成都,cn-sichuan,,30.66,104.063333,legacy
+guanghan,locality,,Guanghan,广汉,cn-sichuan,,30.99,104.25,legacy
+shifang,locality,,Shifang,什邡,cn-sichuan,,31.127,104.167,legacy
+xmn,site,airport,XMN - Xiamen Gaoqi International Airport,厦门高崎国际机场,xiamen,,24.5440,118.1277,approx
+txn,site,airport,TXN - Huangshan Tunxi International Airport,黄山屯溪国际机场,huangshan,,29.7333,118.2561,approx
+sha,site,airport,SHA - Shanghai Hongqiao International Airport,上海虹桥国际机场,shanghai,,31.1979,121.3363,approx
+tsn,site,airport,TSN - Tianjin Binhai International Airport,天津滨海国际机场,tianjin,,39.1244,117.3462,approx
+xiy,site,airport,XIY - Xi'an Xianyang International Airport,西安咸阳国际机场,xianyang,,34.4471,108.7516,approx
+ctu,site,airport,CTU - Chengdu Shuangliu International Airport,成都双流国际机场,chengdu,,30.5785,103.9471,approx
+gulangyu,site,landmark,Gulangyu,鼓浪屿,xiamen,,24.4478,118.0672,approx
+railway-culture-park,site,park,Railway Culture Park,铁路文化公园,xiamen,,24.4530,118.0890,approx
+zhongshan-road,site,landmark,Zhongshan Road,中山路,xiamen,,24.4560,118.0760,approx
+zengcuoan,site,landmark,Zengcuoan,曾厝垵,xiamen,,24.4290,118.1280,approx
+xiamen-university,site,campus,Xiamen University,厦门大学,xiamen,,24.4370,118.0980,approx
+tunxi-old-street,site,landmark,Tunxi Old Street,屯溪老街,huangshan,,29.7090,118.3100,approx
+xidi,site,landmark,Xidi,西递,yi-county,,29.9040,117.9880,approx
+hongcun,site,landmark,Hongcun,宏村,yi-county,,30.0030,117.9880,approx
+huizhou-ancient-town,site,landmark,Huizhou Ancient Town,徽州古城,she-county,,29.8680,118.4370,approx
+tangyue-memorial-archway-cluster,site,landmark,Tangyue Memorial Archway Cluster,棠樾牌坊群,she-county,,29.8510,118.3640,approx
+shanghai-jiao-tong-university,site,campus,Shanghai Jiao Tong University,上海交通大学,shanghai,,31.2000,121.4330,approx
+lu-xun-park,site,park,Lu Xun Park,鲁迅公园,shanghai,,31.2730,121.4810,approx
+jing-an-temple,site,religious,Jing'an Temple,静安寺,shanghai,,31.2235,121.4455,approx
+tongji-university,site,campus,Tongji University,同济大学,shanghai,,31.2830,121.5030,approx
+nanjing-road,site,landmark,Nanjing Road,南京路,shanghai,,31.2350,121.4750,approx
+city-temple-of-shanghai,site,religious,City Temple of Shanghai,上海城隍庙,shanghai,,31.2270,121.4920,approx
+yu-garden,site,park,Yu Garden,豫园,shanghai,,31.2272,121.4921,approx
+xitang,site,landmark,Xitang,西塘,jiashan,,30.9440,120.8900,approx
+five-great-avenues,site,landmark,Five Great Avenues,五大道,tianjin,,39.1100,117.2000,approx
+guwenhua-jie,site,landmark,Guwenhua Jie,古文化街,tianjin,,39.1440,117.1900,approx
+tianjin-italian-style-town,site,landmark,Tianjin Italian Style Town,天津意式风情区,tianjin,,39.1350,117.1950,approx
+porcelain-house,site,landmark,Porcelain House,瓷房子,tianjin,,39.1240,117.2000,approx
+tianjin-university,site,campus,Tianjin University,天津大学,tianjin,,39.1070,117.1700,approx
+nankai-university,site,campus,Nankai University,南开大学,tianjin,,39.1030,117.1640,approx
+tiananmen,site,landmark,Tiananmen,天安门,beijing,,39.9087,116.3975,approx
+forbidden-city,site,landmark,Forbidden City,故宫,beijing,,39.9163,116.3972,approx
+jingshan-park,site,park,Jingshan Park,景山公园,beijing,,39.9250,116.3960,approx
+beihai-park,site,park,Beihai Park,北海公园,beijing,,39.9260,116.3890,approx
+prince-gong-s-mansion,site,landmark,Prince Gong's Mansion,恭王府,beijing,,39.9370,116.3860,approx
+nanluoguxiang,site,landmark,Nanluoguxiang,南锣鼓巷,beijing,,39.9370,116.4030,approx
+temple-of-heaven,site,religious,Temple of Heaven,天坛,beijing,,39.8822,116.4066,approx
+national-museum-of-china,site,museum,National Museum of China,中国国家博物馆,beijing,,39.9051,116.4010,approx
+peking-university,site,campus,Peking University,北京大学,beijing,,39.9920,116.3050,approx
+fortifications-of-xi-an,site,landmark,Fortifications of Xi'an,西安城墙,xi-an,,34.2520,108.9470,approx
+bell-tower-of-xi-an,site,landmark,Bell Tower of Xi'an,西安钟楼,xi-an,,34.2610,108.9420,approx
+great-mosque-of-xi-an,site,religious,Great Mosque of Xi'an,西安大清真寺,xi-an,,34.2632,108.9366,approx
+huaqing-palace,site,landmark,Huaqing Palace,华清宫,xi-an,,34.3640,109.2130,approx
+terracotta-army,site,landmark,Terracotta Army,秦始皇兵马俑,xi-an,,34.3841,109.2785,approx
+giant-wild-goose-pagoda,site,landmark,Giant Wild Goose Pagoda,大雁塔,xi-an,,34.2190,108.9640,approx
+xi-an-jiaotong-university,site,campus,Xi'an Jiaotong University,西安交通大学,xi-an,,34.2460,108.9840,approx
+sanxingdui-museum,site,museum,Sanxingdui Museum,三星堆博物馆,guanghan,,31.0000,104.2100,approx
+red-valley,site,natural,Red Valley,红峡谷,shifang,,31.3900,103.9500,approx
+chuanxindian-earthquake-relic-site,site,landmark,Chuanxindian Earthquake Relic Site,穿心店地震遗址,shifang,,31.2900,104.0100,approx
+jinli,site,landmark,Jinli,锦里,chengdu,,30.6450,104.0480,approx
+wuhou-shrine,site,religious,Wuhou Shrine,武侯祠,chengdu,,30.6460,104.0470,approx
+chengdu-research-base-of-giant-panda-breeding,site,landmark,Chengdu Research Base of Giant Panda Breeding,成都大熊猫繁育研究基地,chengdu,,30.7330,104.1460,approx
+museum-of-foochow-arsenal-1866,site,museum,Museum of Foochow Arsenal 1866,中国船政文化博物馆,fuzhou,,25.9960,119.4560,approx
+shenzhen-stadium,site,stadium,Shenzhen Stadium,深圳体育场,shenzhen,,22.5610,114.0890,approx
+tseung-kwan-o-sports-ground,site,stadium,Tseung Kwan O Sports Ground,将军澳运动场,hong-kong,,22.3120,114.2640,approx
+hammer-hill-road-sports-ground,site,stadium,Hammer Hill Road Sports Ground,斧山道运动场,hong-kong,,22.3400,114.2020,approx
+tsing-yi-sports-ground,site,stadium,Tsing Yi Sports Ground,青衣运动场,hong-kong,,22.3540,114.1040,approx
+siu-sai-wan-sports-ground,site,stadium,Siu Sai Wan Sports Ground,小西湾运动场,hong-kong,,22.2620,114.2490,approx
+chi-lin-nunnery,site,landmark,Chi Lin Nunnery,志莲净苑,hong-kong,,22.3404,114.2050,approx
+wong-tai-sin-temple,site,religious,Wong Tai Sin Temple,黄大仙祠,hong-kong,,22.3425,114.1937,approx
+tsing-yi,site,district,Tsing Yi,青衣,hong-kong,,22.3500,114.1050,approx
+lamma-island,site,natural,Lamma Island,南丫岛,hong-kong,,22.2100,114.1250,approx
+gb,country,,United Kingdom,英国,,,,,
+gb-england,region,,England,英格兰,gb,,,,
+birmingham,locality,,Birmingham,伯明翰,gb-england,,52.48,-1.9025,legacy
+west-bromwich,locality,,West Bromwich,西布罗姆维奇,gb-england,birmingham,52.519,-1.995,legacy
+stratford-upon-avon,locality,,Stratford-upon-Avon,埃文河畔斯特拉特福,gb-england,,52.192778,-1.706389,legacy
+bristol,locality,,Bristol,布里斯托尔,gb-england,,51.453611,-2.5975,legacy
+bath,locality,,Bath,巴斯,gb-england,,51.3814,-2.3597,legacy
+amesbury,locality,,Amesbury,埃姆斯贝里,gb-england,,51.173,-1.78,legacy
+salisbury,locality,,Salisbury,索尔兹伯里,gb-england,,51.069722,-1.795,legacy
+york,locality,,York,约克,gb-england,,53.96,-1.08,legacy
+cambridge,locality,,Cambridge,剑桥,gb-england,,52.205,0.1225,legacy
+oxford,locality,,Oxford,牛津,gb-england,,51.751944,-1.257778,legacy
+liverpool,locality,,Liverpool,利物浦,gb-england,,53.4072,-2.9917,legacy
+manchester,locality,,Manchester,曼彻斯特,gb-england,,53.48,-2.25,legacy
+london,locality,,London,伦敦,gb-england,,51.507222,-0.1275,legacy
+gb-wales,region,,Wales,威尔士,gb,,,,
+cardiff,locality,,Cardiff,加的夫,gb-wales,,51.481667,-3.179167,legacy
+luton,locality,,Luton,卢顿,gb-england,,51.878333,-0.414722,legacy
+crawley,locality,,Crawley,克劳利,gb-england,,51.109167,-0.187222,legacy
+gg,country,,Guernsey,根西,,,,,
+gg-forest,region,,Forest,弗雷斯特堂区,gg,,,,
+forest,locality,,Forest,弗雷斯特,gg-forest,,49.4258,-2.5976,legacy
+gg-saint-peter-port,region,,Saint Peter Port,圣彼得港堂区,gg,,,,
+saint-peter-port,locality,,Saint Peter Port,圣彼得港,gg-saint-peter-port,,49.4555,-2.5368,legacy
+je,country,,Jersey,泽西,,,,,
+je-saint-peter,region,,Saint Peter,圣彼得堂区,je,,,,
+saint-peter,locality,,Saint Peter,圣彼得,je-saint-peter,,49.21805,-2.19109,legacy
+je-saint-helier,region,,Saint Helier,圣赫利尔堂区,je,,,,
+saint-helier,locality,,Saint Helier,圣赫利尔,je-saint-helier,,49.185833,-2.11,legacy
+je-saint-brelade,region,,Saint Brelade,圣布雷拉德堂区,je,,,,
+saint-brelade,locality,,Saint Brelade,圣布雷拉德,je-saint-brelade,,49.19696,-2.19658,legacy
+im,country,,Isle of Man,马恩岛,,,,,
+im-rushen,region,,Rushen,拉申区,im,,,,
+castletown,locality,,Castletown,卡斯尔敦,im-rushen,,54.074,-4.654,legacy
+im-middle,region,,Middle,中部区,im,,,,
+douglas,locality,,Douglas,道格拉斯,im-middle,,54.15,-4.4775,legacy
+ie,country,,Ireland,爱尔兰,,,,,
+ie-dublin,region,,Dublin,都柏林郡,ie,,,,
+dublin,locality,,Dublin,都柏林,ie-dublin,,53.35,-6.260278,legacy
+ie-galway,region,,Galway,戈尔韦郡,ie,,,,
+galway,locality,,Galway,戈尔韦,ie-galway,,53.271944,-9.048889,legacy
+ie-cork,region,,Cork,科克郡,ie,,,,
+cork,locality,,Cork,科克,ie-cork,,51.897222,-8.47,legacy
+ma,country,,Morocco,摩洛哥,,,,,
+ma-marrakesh-safi,region,,Marrakesh-Safi,马拉喀什-萨菲大区,ma,,,,
+marrakesh,locality,,Marrakesh,马拉喀什,ma-marrakesh-safi,,31.63,-8.008889,legacy
+ma-draa-tafilalet,region,,Drâa-Tafilalet,德拉-塔菲拉勒特大区,ma,,,,
+ouarzazate,locality,,Ouarzazate,瓦尔扎扎特,ma-draa-tafilalet,,30.916667,-6.916667,legacy
+boumalne-dades,locality,,Boumalne Dades,布马勒讷达德斯,ma-draa-tafilalet,,31.423611,-6.072222,legacy
+tinghir,locality,,Tinghir,廷吉尔,ma-draa-tafilalet,,31.514722,-5.532778,legacy
+ma-fez-meknes,region,,Fez-Meknes,非斯-梅克内斯大区,ma,,,,
+fez,locality,,Fez,非斯,ma-fez-meknes,,34.043333,-5.003333,legacy
+ma-casablanca-settat,region,,Casablanca-Settat,卡萨布兰卡-塞塔特大区,ma,,,,
+casablanca,locality,,Casablanca,卡萨布兰卡,ma-casablanca-settat,,33.533333,-7.583333,legacy
+gi,country,,Gibraltar,直布罗陀,,,,,
+gibraltar,locality,,Gibraltar,直布罗陀,gi,,36.140775,-5.353758,legacy
+ae-abu-dhabi,region,,Abu Dhabi,阿布扎比酋长国,ae,,,,
+abu-dhabi,locality,,Abu Dhabi,阿布扎比,ae-abu-dhabi,,24.466667,54.366667,legacy
+cn-ningxia,region,,Ningxia,宁夏回族自治区,cn,,,,
+yinchuan,locality,,Yinchuan,银川,cn-ningxia,,38.485,106.225,legacy
+jp,country,,Japan,日本,,,,,
+jp-osaka,region,,Osaka,大阪府,jp,,,,
+osaka,locality,,Osaka,大阪,jp-osaka,,34.693889,135.502222,legacy
+jp-kyoto,region,,Kyoto,京都府,jp,,,,
+kyoto,locality,,Kyoto,京都,jp-kyoto,,35.01161,135.76811,legacy
+jp-nara,region,,Nara,奈良县,jp,,,,
+nara,locality,,Nara,奈良,jp-nara,,34.684444,135.805,legacy
+ie-clare,region,,Clare,克莱尔郡,ie,,,,
+ma-tanger-tetouan-al-hoceima,region,,Tanger-Tetouan-Al Hoceima,丹吉尔-得土安-胡塞马大区,ma,,,,
+letterfrack,locality,,Letterfrack,莱特弗拉克,ie-galway,,53.5536,-9.9486,approx
+liscannor,locality,,Liscannor,利斯坎诺,ie-clare,,52.939,-9.393,approx
+merzouga,locality,,Merzouga,梅尔祖卡,ma-draa-tafilalet,,31.099,-4.013,approx
+tangier,locality,,Tangier,丹吉尔,ma-tanger-tetouan-al-hoceima,,35.7595,-5.834,approx
+bhx,site,airport,BHX - Birmingham Airport,伯明翰机场,birmingham,,52.4539,-1.7480,approx
+gci,site,airport,GCI - Guernsey Airport,根西机场,forest,,49.4350,-2.6020,approx
+jer,site,airport,JER - Jersey Airport,泽西机场,saint-peter,,49.2079,-2.1955,approx
+ltn,site,airport,LTN - London Luton Airport,伦敦卢顿机场,luton,,51.8747,-0.3683,approx
+lgw,site,airport,LGW - London Gatwick Airport,伦敦盖特威克机场,crawley,,51.1537,-0.1821,approx
+lhr,site,airport,LHR - London Heathrow Airport,伦敦希思罗机场,london,,51.4700,-0.4543,approx
+iom,site,airport,IOM - Isle of Man Airport,马恩岛机场,castletown,,54.0833,-4.6239,approx
+dub,site,airport,DUB - Dublin Airport,都柏林机场,dublin,,53.4264,-6.2499,approx
+ork,site,airport,ORK - Cork Airport,科克机场,cork,,51.8413,-8.4911,approx
+rak,site,airport,RAK - Marrakesh Menara Airport,马拉喀什迈纳拉机场,marrakesh,,31.6069,-8.0363,approx
+cmn,site,airport,CMN - Mohammed V International Airport,穆罕默德五世国际机场,casablanca,,33.3675,-7.5900,approx
+tng,site,airport,TNG - Tangier Ibn Battouta Airport,丹吉尔伊本·白图泰机场,tangier,,35.7269,-5.9169,approx
+gib,site,airport,GIB - Gibraltar International Airport,直布罗陀国际机场,gibraltar,,36.1512,-5.3497,approx
+inc,site,airport,INC - Yinchuan Hedong International Airport,银川河东国际机场,yinchuan,,38.3228,106.3928,approx
+kix,site,airport,KIX - Kansai International Airport,关西国际机场,osaka,,34.4320,135.2304,approx
+szx,site,airport,SZX - Shenzhen Bao'an International Airport,深圳宝安国际机场,shenzhen,,22.6393,113.8107,approx
+st-andrew-s,site,stadium,St Andrew's,圣安德鲁斯球场,birmingham,,52.4757,-1.8681,approx
+villa-park,site,stadium,Villa Park,维拉公园球场,birmingham,,52.5092,-1.8848,approx
+bull-ring,site,landmark,Bull Ring,牛环,birmingham,,52.4776,-1.8940,approx
+library-of-birmingham,site,landmark,Library of Birmingham,伯明翰图书馆,birmingham,,52.4797,-1.9085,approx
+university-of-birmingham,site,campus,University of Birmingham,伯明翰大学,birmingham,,52.4508,-1.9305,approx
+the-hawthorns,site,stadium,The Hawthorns,山楂球场,west-bromwich,,52.5090,-1.9639,approx
+shakespeare-s-birthplace,site,landmark,Shakespeare's Birthplace,莎士比亚出生地,stratford-upon-avon,,52.1940,-1.7083,approx
+new-place,site,landmark,New Place,莎士比亚故居,stratford-upon-avon,,52.1907,-1.7077,approx
+church-of-the-holy-trinity,site,religious,Church of the Holy Trinity,圣三一教堂,stratford-upon-avon,,52.1866,-1.7073,approx
+anne-hathaway-s-cottage,site,landmark,Anne Hathaway's Cottage,安妮·海瑟薇小屋,stratford-upon-avon,,52.1908,-1.7325,approx
+bristol-city-hall,site,landmark,Bristol City Hall,布里斯托尔市政厅,bristol,,51.4526,-2.6019,approx
+clifton-suspension-bridge,site,landmark,Clifton Suspension Bridge,克利夫顿吊桥,bristol,,51.4549,-2.6278,approx
+roman-baths,site,landmark,Roman Baths,罗马浴场,bath,,51.3809,-2.3596,approx
+royal-crescent,site,landmark,Royal Crescent,皇家新月,bath,,51.3873,-2.3680,approx
+pulteney-bridge,site,landmark,Pulteney Bridge,普尔特尼桥,bath,,51.3830,-2.3578,approx
+stonehenge,site,landmark,Stonehenge,巨石阵,amesbury,,51.1789,-1.8262,approx
+salisbury-cathedral,site,religious,Salisbury Cathedral,索尔兹伯里座堂,salisbury,,51.0650,-1.7975,approx
+old-sarum,site,landmark,Old Sarum,旧索勒姆,salisbury,,51.0930,-1.8050,approx
+national-railway-museum,site,museum,National Railway Museum,大英铁路博物馆,york,,53.9606,-1.0964,approx
+the-shambles,site,landmark,The Shambles,肉铺街,york,,53.9594,-1.0801,approx
+york-minster,site,landmark,York Minster,约克座堂,york,,53.9623,-1.0819,approx
+york-castle,site,landmark,York Castle,约克城堡,york,,53.9558,-1.0800,approx
+university-of-cambridge,site,campus,University of Cambridge,剑桥大学,cambridge,,52.2054,0.1132,approx
+fitzwilliam-museum,site,museum,Fitzwilliam Museum,菲茨威廉博物馆,cambridge,,52.2002,0.1195,approx
+university-of-oxford,site,campus,University of Oxford,牛津大学,oxford,,51.7548,-1.2544,approx
+oxford-university-museum-of-natural-history,site,museum,Oxford University Museum of Natural History,牛津大学自然史博物馆,oxford,,51.7587,-1.2556,approx
+oxford-castle,site,landmark,Oxford Castle,牛津城堡,oxford,,51.7518,-1.2633,approx
+royal-albert-dock,site,landmark,Royal Albert Dock,皇家阿尔伯特码头,liverpool,,53.4005,-2.9929,approx
+merseyside-maritime-museum,site,museum,Merseyside Maritime Museum,默西塞德郡海事博物馆,liverpool,,53.4012,-2.9930,approx
+anfield,site,stadium,Anfield,安菲尔德球场,liverpool,,53.4308,-2.9608,approx
+etihad-stadium,site,stadium,Etihad Stadium,伊蒂哈德球场,manchester,,53.4831,-2.2004,approx
+university-of-manchester,site,campus,University of Manchester,曼彻斯特大学,manchester,,53.4668,-2.2339,approx
+old-trafford,site,stadium,Old Trafford,老特拉福德球场,manchester,,53.4631,-2.2913,approx
+stamford-bridge,site,stadium,Stamford Bridge,斯坦福桥球场,london,,51.4817,-0.1910,approx
+emirates-stadium,site,stadium,Emirates Stadium,酋长球场,london,,51.5549,-0.1084,approx
+wembley-stadium,site,stadium,Wembley Stadium,温布利球场,london,,51.5560,-0.2796,approx
+buckingham-palace,site,landmark,Buckingham Palace,白金汉宫,london,,51.5014,-0.1419,approx
+palace-of-westminster,site,landmark,Palace of Westminster,威斯敏斯特宫,london,,51.4995,-0.1248,approx
+st-james-s-park,site,park,St James's Park,圣詹姆斯公园,london,,51.5025,-0.1348,approx
+st-paul-s-cathedral,site,religious,St Paul's Cathedral,圣保罗座堂,london,,51.5138,-0.0984,approx
+tower-bridge,site,landmark,Tower Bridge,伦敦塔桥,london,,51.5055,-0.0754,approx
+royal-observatory-greenwich,site,landmark,"Royal Observatory, Greenwich",格林尼治皇家天文台,london,,51.4769,-0.0005,approx
+natural-history-museum,site,museum,Natural History Museum,自然史博物馆,london,,51.4967,-0.1764,approx
+national-gallery,site,museum,National Gallery,国家美术馆,london,,51.5089,-0.1283,approx
+trafalgar-square,site,landmark,Trafalgar Square,特拉法加广场,london,,51.5080,-0.1281,approx
+british-museum,site,museum,British Museum,大英博物馆,london,,51.5194,-0.1270,approx
+wales-millennium-centre,site,landmark,Wales Millennium Centre,威尔士千禧中心,cardiff,,51.4650,-3.1634,approx
+cardiff-city-hall,site,landmark,Cardiff City Hall,加的夫市政厅,cardiff,,51.4850,-3.1790,approx
+principality-stadium,site,stadium,Principality Stadium,亲王国球场,cardiff,,51.4782,-3.1826,approx
+saint-peter-port-harbour,site,landmark,Saint Peter Port Harbour,圣彼得港码头,saint-peter-port,,49.4560,-2.5330,approx
+candie-gardens,site,park,Candie Gardens,康迪花园,saint-peter-port,,49.4590,-2.5410,approx
+liberation-square,site,landmark,Liberation Square,解放广场,saint-helier,,49.1830,-2.1100,approx
+la-corbiere-lighthouse,site,landmark,La Corbière Lighthouse,拉科比耶尔灯塔,saint-brelade,,49.1800,-2.2500,approx
+castle-rushen,site,landmark,Castle Rushen,拉申城堡,castletown,,54.0737,-4.6530,approx
+manx-museum,site,museum,Manx Museum,马恩岛博物馆,douglas,,54.1530,-4.4800,approx
+douglas-central-beach,site,natural,Douglas Central Beach,道格拉斯中央海滩,douglas,,54.1560,-4.4740,approx
+dublin-castle,site,landmark,Dublin Castle,都柏林城堡,dublin,,53.3429,-6.2674,approx
+trinity-college-dublin,site,campus,Trinity College Dublin,都柏林圣三一学院,dublin,,53.3438,-6.2546,approx
+o-connell-bridge,site,landmark,O'Connell Bridge,奥康奈尔桥,dublin,,53.3472,-6.2591,approx
+eyre-square,site,landmark,Eyre Square,艾尔广场,galway,,53.2743,-9.0490,approx
+spanish-arch,site,landmark,Spanish Arch,西班牙拱门,galway,,53.2700,-9.0540,approx
+galway-cathedral,site,religious,Galway Cathedral,戈尔韦主教座堂,galway,,53.2752,-9.0577,approx
+eamonn-deacy-park,site,stadium,Eamonn Deacy Park,埃蒙·迪西公园球场,galway,,53.2870,-9.0400,approx
+connemara-national-park,site,park,Connemara National Park,康尼马拉国家公园,letterfrack,,53.5500,-9.9450,approx
+kylemore-abbey,site,religious,Kylemore Abbey,凯尔莫尔修道院,letterfrack,,53.5617,-9.8893,approx
+cliffs-of-moher,site,landmark,Cliffs of Moher,莫赫悬崖,liscannor,,52.9715,-9.4309,approx
+blarney-castle,site,landmark,Blarney Castle,布拉尼城堡,cork,,51.9291,-8.5709,approx
+fota-wildlife-park,site,park,Fota Wildlife Park,福塔野生动物园,cork,,51.8900,-8.3080,approx
+jemaa-el-fnaa,site,landmark,Jemaa el-Fnaa,杰马艾夫纳广场,marrakesh,,31.6258,-7.9891,approx
+majorelle-garden,site,park,Majorelle Garden,马若雷勒花园,marrakesh,,31.6417,-8.0033,approx
+ben-youssef-madrasa,site,landmark,Ben Youssef Madrasa,本优素福伊斯兰学院,marrakesh,,31.6318,-7.9860,approx
+el-badi-palace,site,landmark,El Badi Palace,巴迪宫,marrakesh,,31.6184,-7.9858,approx
+bahia-palace,site,landmark,Bahia Palace,巴希亚宫,marrakesh,,31.6216,-7.9832,approx
+kutubiyya-mosque,site,religious,Kutubiyya Mosque,库图比亚清真寺,marrakesh,,31.6237,-7.9936,approx
+ait-benhaddou,site,landmark,Aït Benhaddou,阿伊特本哈杜,ouarzazate,,31.0470,-7.1320,approx
+dades-gorges,site,landmark,Dadès Gorges,达德斯峡谷,boumalne-dades,,31.5500,-5.9100,approx
+todgha-gorge,site,landmark,Todgha Gorge,托德拉峡谷,tinghir,,31.5880,-5.5890,approx
+sahara-desert,site,landmark,Sahara Desert,撒哈拉沙漠,merzouga,,31.1400,-3.9700,approx
+bab-bou-jeloud,site,landmark,Bab Bou Jeloud,布日卢蓝门,fez,,34.0617,-4.9840,approx
+zawiya-of-sidi-ahmed-al-tijani,site,landmark,Zawiya of Sidi Ahmed al-Tijani,西迪·艾哈迈德·提加尼陵墓,fez,,34.0660,-4.9740,approx
+chouara-tannery,site,landmark,Chouara Tannery,舍瓦拉皮革染坊,fez,,34.0660,-4.9710,approx
+hassan-ii-mosque,site,religious,Hassan II Mosque,哈桑二世清真寺,casablanca,,33.6085,-7.6328,approx
+rock-of-gibraltar,site,landmark,Rock of Gibraltar,直布罗陀巨岩,gibraltar,,36.1244,-5.3431,approx
+europa-point,site,landmark,Europa Point,欧罗巴角,gibraltar,,36.1098,-5.3452,approx
+burj-khalifa,site,landmark,Burj Khalifa,哈利法塔,dubai,,25.1972,55.2744,approx
+jumeirah-mosque,site,religious,Jumeirah Mosque,朱美拉清真寺,dubai,,25.2340,55.2650,approx
+dubai-mall,site,landmark,Dubai Mall,迪拜购物中心,dubai,,25.1985,55.2796,approx
+palm-jumeirah,site,landmark,Palm Jumeirah,朱美拉棕榈岛,dubai,,25.1124,55.1390,approx
+burj-al-arab,site,landmark,Burj Al Arab,阿拉伯塔,dubai,,25.1412,55.1853,approx
+sheikh-zayed-grand-mosque,site,religious,Sheikh Zayed Grand Mosque,谢赫扎耶德大清真寺,abu-dhabi,,24.4128,54.4750,approx
+marina-village,site,landmark,Marina Village,码头村,abu-dhabi,,24.4760,54.3220,approx
+workers-stadium,site,stadium,Workers' Stadium,工人体育场,beijing,,39.9296,116.4418,approx
+798-art-zone,site,landmark,798 Art Zone,798艺术区,beijing,,39.9840,116.4950,approx
+temple-street,site,religious,Temple Street,庙街,hong-kong,,22.3060,114.1700,approx
+henan-art-center,site,landmark,Henan Art Center,河南艺术中心,zhengzhou,,34.7760,113.7260,approx
+yasaka-shrine,site,religious,Yasaka Shrine,八坂神社,kyoto,,35.0037,135.7785,approx
+kinkaku-ji,site,landmark,Kinkaku-ji,金阁寺,kyoto,,35.0394,135.7292,approx
+kiyomizu-dera,site,landmark,Kiyomizu-dera,清水寺,kyoto,,34.9949,135.7850,approx
+nara-park,site,park,Nara Park,奈良公园,nara,,34.6851,135.8430,approx
+yakushi-ji,site,landmark,Yakushi-ji,药师寺,nara,,34.6684,135.7843,approx
+todai-ji,site,landmark,Tōdai-ji,东大寺,nara,,34.6890,135.8398,approx
+osaka-castle,site,landmark,Osaka Castle,大阪城,osaka,,34.6873,135.5262,approx
+universal-studios-japan,site,landmark,Universal Studios Japan,日本环球影城,osaka,,34.6654,135.4323,approx
+cn-hubei,region,,Hubei,湖北省,cn,,,,
+wuhan,locality,,Wuhan,武汉,cn-hubei,,30.595,114.2975,legacy
+coventry,locality,,Coventry,考文垂,gb-england,,52.408056,-1.510556,legacy
+fr,country,,France,法国,,,,,
+fr-ile-de-france,region,,Île-de-France,法兰西岛大区,fr,,,,
+paris,locality,,Paris,巴黎,fr-ile-de-france,,48.8567,2.3522,legacy
+ch,country,,Switzerland,瑞士,,,,,
+ch-geneva,region,,Geneva,日内瓦州,ch,,,,
+geneva,locality,,Geneva,日内瓦,ch-geneva,,46.201667,6.146944,legacy
+fr-auvergne-rhone-alpes,region,,Auvergne-Rhône-Alpes,奥弗涅-罗讷-阿尔卑斯大区,fr,,,,
+val-thorens,locality,,Val Thorens,瓦尔托朗,fr-auvergne-rhone-alpes,,45.2980,6.5800,approx
+cdg,site,airport,CDG - Paris Charles de Gaulle International Airport,巴黎夏尔·戴高乐机场,paris,,49.0097,2.5479,approx
+gva,site,airport,GVA - Geneva Airport,日内瓦机场,geneva,,46.2381,6.1090,approx
+cheung-chau,site,landmark,Cheung Chau,长洲,hong-kong,,22.2100,114.0290,approx
+hong-kong-disneyland,site,landmark,Hong Kong Disneyland,香港迪士尼乐园,hong-kong,,22.3130,114.0413,approx
+city-of-dreams,site,landmark,City of Dreams,新濠天地,macau,,22.1490,113.5660,approx
+centro-desportivo-olimpico,site,stadium,Centro Desportivo Olímpico,奥林匹克体育中心,macau,,22.1530,113.5560,approx
+hubu-alley,site,landmark,Hubu Alley,户部巷,wuhan,,30.5460,114.2990,approx
+wuhan-yangtze-river-bridge,site,landmark,Wuhan Yangtze River Bridge,武汉长江大桥,wuhan,,30.5500,114.2880,approx
+jianghan-road,site,landmark,Jianghan Road,江汉路,wuhan,,30.5810,114.2880,approx
+hongkou-football-stadium,site,stadium,Hongkou Football Stadium,虹口足球场,shanghai,,31.2720,121.4790,approx
+tianzifang,site,landmark,Tianzifang,田子坊,shanghai,,31.2090,121.4680,approx
+shanghai-stadium,site,stadium,Shanghai Stadium,上海体育场,shanghai,,31.1830,121.4370,approx
+fuzimiao,site,landmark,Fuzimiao,夫子庙,nanjing,,32.0220,118.7880,approx
+nanjing-museum,site,museum,Nanjing Museum,南京博物院,nanjing,,32.0410,118.8250,approx
+nanjing-olympic-sports-centre,site,stadium,Nanjing Olympic Sports Centre,南京奥林匹克体育中心,nanjing,,32.0090,118.7200,approx
+ashmolean-museum,site,museum,Ashmolean Museum,阿什莫林博物馆,oxford,,51.7554,-1.2600,approx
+history-of-science-museum,site,museum,History of Science Museum,科学史博物馆,oxford,,51.7544,-1.2553,approx
+chinatown,site,landmark,Chinatown,伦敦唐人街,london,,51.5117,-0.1310,approx
+hyde-park,site,park,Hyde Park,海德公园,london,,51.5073,-0.1657,approx
+university-of-warwick,site,campus,University of Warwick,华威大学,coventry,,52.3793,-1.5615,approx
+eiffel-tower,site,landmark,Eiffel Tower,埃菲尔铁塔,paris,,48.8584,2.2945,approx
+notre-dame-de-paris,site,landmark,Notre-Dame de Paris,巴黎圣母院,paris,,48.8530,2.3499,approx
+lake-geneva,site,natural,Lake Geneva,莱芒湖,geneva,,46.2090,6.1560,approx
+palace-of-nations,site,landmark,Palace of Nations,万国宫,geneva,,46.2266,6.1405,approx
+windsor,locality,,Windsor,温莎,gb-england,,51.4791,-0.6095,legacy
+reading,locality,,Reading,雷丁,gb-england,,51.454167,-0.973056,legacy
+verona,locality,,Verona,维罗纳,it-veneto,,45.438611,10.992778,legacy
+treviso,locality,,Treviso,特雷维索,it-veneto,,45.6658,12.2456,legacy
+mt,country,,Malta,马耳他,,,,,
+mt-southern,region,,Southern,南部区,mt,,,,
+luqa,locality,,Luqa,卢加,mt-southern,,35.859722,14.489167,legacy
+mt-port,region,,Port,港口区,mt,,,,
+valletta,locality,,Valletta,瓦莱塔,mt-port,,35.898333,14.5125,legacy
+marsaxlokk,locality,,Marsaxlokk,马尔萨什洛克,mt-southern,,35.841667,14.544722,legacy
+mt-western,region,,Western,西部区,mt,,,,
+mdina,locality,,Mdina,姆迪纳,mt-western,,35.885833,14.403056,legacy
+qrendi,locality,,Qrendi,格伦迪,mt-western,,35.834167,14.458889,legacy
+pt-porto,region,,Porto,波尔图区,pt,,,,
+porto,locality,,Porto,波尔图,pt-porto,,41.15,-8.6108,legacy
+nl,country,,Netherlands,荷兰,,,,,
+nl-north-holland,region,,North Holland,北荷兰省,nl,,,,
+amsterdam,locality,,Amsterdam,阿姆斯特丹,nl-north-holland,,52.372778,4.893611,legacy
+zaandam,locality,,Zaandam,赞丹,nl-north-holland,,52.433333,4.833333,legacy
+gb-scotland,region,,Scotland,苏格兰,gb,,,,
+edinburgh,locality,,Edinburgh,爱丁堡,gb-scotland,,55.953333,-3.189167,legacy
+glasgow,locality,,Glasgow,格拉斯哥,gb-scotland,,55.861111,-4.25,legacy
+luss,locality,,Luss,卢斯,gb-scotland,,56.101491,-4.642252,legacy
+glen-coe,locality,,Glen Coe,格伦科,gb-scotland,,56.667778,-4.986667,legacy
+fort-william,locality,,Fort William,威廉堡,gb-scotland,,56.8198,-5.1052,legacy
+glenfinnan,locality,,Glenfinnan,格伦菲南,gb-scotland,,56.870833,-5.446389,legacy
+portree,locality,,Portree,波特里,gb-scotland,,57.412,-6.192,legacy
+dornie,locality,,Dornie,多尼,gb-scotland,,57.2763,-5.5156,legacy
+fort-augustus,locality,,Fort Augustus,奥古斯都堡,gb-scotland,,57.1432,-4.6807,legacy
+pitlochry,locality,,Pitlochry,皮特洛赫里,gb-scotland,,56.705,-3.733,legacy
+st-andrews,locality,,St Andrews,圣安德鲁斯,gb-scotland,,56.3404,-2.7955,legacy
+woodstock,locality,,Woodstock,伍德斯托克,gb-england,,51.848,-1.354,approx
+windsor-castle,site,landmark,Windsor Castle,温莎城堡,windsor,,51.4839,-0.6044,approx
+blenheim-palace,site,landmark,Blenheim Palace,布莱尼姆宫,woodstock,,51.8414,-1.3609,approx
+lin,site,airport,LIN - Milan Linate Airport,米兰利纳特机场,milan,,45.4451,9.2767,approx
+tsf,site,airport,TSF - Treviso Airport,特雷维索机场,treviso,,45.6484,12.1944,approx
+mla,site,airport,MLA - Malta International Airport,马耳他国际机场,luqa,,35.8575,14.4775,approx
+opo,site,airport,OPO - Francisco Sá Carneiro Airport,弗朗西斯科·萨·卡内罗机场,porto,,41.2481,-8.6814,approx
+ams,site,airport,AMS - Amsterdam Airport Schiphol,阿姆斯特丹斯希普霍尔机场,amsterdam,,52.3105,4.7683,approx
+lcy,site,airport,LCY - London City Airport,伦敦城市机场,london,,51.5048,0.0495,approx
+piazza-delle-erbe,site,landmark,Piazza delle Erbe,百草广场,verona,,45.4432,10.9972,approx
+casa-di-giulietta,site,landmark,Casa di Giulietta,朱丽叶之家,verona,,45.4419,10.9985,approx
+verona-arena,site,landmark,Verona Arena,维罗纳圆形竞技场,verona,,45.439,10.9944,approx
+murano,site,natural,Murano,穆拉诺岛,venice,,45.4588,12.353,approx
+burano,site,natural,Burano,布拉诺岛,venice,,45.4855,12.4167,approx
+st-john-s-co-cathedral,site,religious,St John's Co-Cathedral,圣若望副主教座堂,valletta,,35.8975,14.5125,approx
+upper-barrakka-gardens,site,park,Upper Barrakka Gardens,上巴拉卡花园,valletta,,35.8948,14.5123,approx
+lower-barrakka-gardens,site,park,Lower Barrakka Gardens,下巴拉卡花园,valletta,,35.8978,14.518,approx
+grandmaster-s-palace,site,landmark,Grandmaster's Palace,大教长宫,valletta,,35.8989,14.5141,approx
+marsaxlokk-port,site,landmark,Marsaxlokk Port,马尔萨什洛克港,marsaxlokk,,35.8414,14.5447,approx
+mdina-gate,site,landmark,Mdina Gate,姆迪纳城门,mdina,,35.8847,14.4033,approx
+st-paul-s-cathedral-mdina,site,religious,St Paul's Cathedral,圣保罗座堂,mdina,,35.8865,14.4038,approx
+blue-grotto,site,natural,Blue Grotto,蓝洞,qrendi,,35.8203,14.4572,approx
+estadio-do-dragao,site,stadium,Estádio do Dragão,巨龙球场,porto,,41.1617,-8.5836,approx
+university-of-the-arts-london,site,campus,University of the Arts London,伦敦艺术大学,london,,51.5357,-0.125,approx
+sherlock-holmes-museum,site,museum,Sherlock Holmes Museum,福尔摩斯纪念馆,london,,51.5237,-0.1585,approx
+king-s-gallery,site,museum,King's Gallery,国王美术馆,london,,51.5001,-0.1425,approx
+university-of-oxford-botanic-garden,site,park,University of Oxford Botanic Garden,牛津大学植物园,oxford,,51.7509,-1.2473,approx
+port-meadow,site,natural,Port Meadow,波特草地,oxford,,51.772,-1.285,approx
+royal-palace-of-amsterdam,site,landmark,Royal Palace of Amsterdam,阿姆斯特丹王宫,amsterdam,,52.3731,4.8913,approx
+dam-square,site,landmark,Dam Square,水坝广场,amsterdam,,52.373,4.8932,approx
+amsterdam-museum,site,museum,Amsterdam Museum,阿姆斯特丹博物馆,amsterdam,,52.37,4.89,approx
+sexmuseum-amsterdam,site,landmark,Sexmuseum Amsterdam,性博物馆,amsterdam,,52.3771,4.897,approx
+de-wallen,site,landmark,De Wallen,德瓦伦,amsterdam,,52.374,4.8985,approx
+van-gogh-museum,site,museum,Van Gogh Museum,梵高博物馆,amsterdam,,52.3584,4.8811,approx
+rijksmuseum,site,landmark,Rijksmuseum,阿姆斯特丹国家博物馆,amsterdam,,52.36,4.8852,approx
+zaanse-schans,site,landmark,Zaanse Schans,赞瑟斯汉斯,zaandam,,52.474,4.816,approx
+wuhan-university,site,campus,Wuhan University,武汉大学,wuhan,,30.538,114.364,approx
+east-lake,site,natural,East Lake,东湖,wuhan,,30.556,114.401,approx
+hubei-provincial-museum,site,museum,Hubei Provincial Museum,湖北省博物馆,wuhan,,30.563,114.366,approx
+edinburgh-castle,site,landmark,Edinburgh Castle,爱丁堡城堡,edinburgh,,55.9486,-3.1999,approx
+royal-mile,site,landmark,Royal Mile,皇家一英里,edinburgh,,55.9503,-3.188,approx
+scott-monument,site,landmark,Scott Monument,司各特纪念塔,edinburgh,,55.9524,-3.1933,approx
+university-of-edinburgh,site,campus,University of Edinburgh,爱丁堡大学,edinburgh,,55.9445,-3.1892,approx
+calton-hill,site,natural,Calton Hill,卡尔顿山,edinburgh,,55.9553,-3.1826,approx
+forth-bridge,site,landmark,Forth Bridge,福斯桥,edinburgh,,56.0004,-3.3886,approx
+george-square,site,landmark,George Square,乔治广场,glasgow,,55.8611,-4.2501,approx
+loch-lomond,site,natural,Loch Lomond,洛蒙德湖,luss,,56.1015,-4.638,approx
+glen-coe-valley,site,natural,Glen Coe,格伦科峡谷,glen-coe,,56.668,-4.987,approx
+old-fort,site,landmark,Old Fort,旧威廉城堡,fort-william,,56.8215,-5.108,approx
+glenfinnan-viaduct,site,landmark,Glenfinnan Viaduct,格伦菲南高架桥,glenfinnan,,56.8762,-5.4318,approx
+the-storr,site,natural,The Storr,斯托尔,portree,,57.507,-6.183,approx
+eilean-donan,site,landmark,Eilean Donan,艾琳多南城堡,dornie,,57.274,-5.5161,approx
+loch-ness,site,natural,Loch Ness,尼斯湖,fort-augustus,,57.147,-4.675,approx
+blair-athol-distillery,site,landmark,Blair Athol Distillery,布莱尔阿托尔酒厂,pitlochry,,56.6985,-3.723,approx
+st-andrews-castle,site,landmark,St Andrews Castle,圣安德鲁斯城堡,st-andrews,,56.3418,-2.79,approx
+st-andrews-cathedral,site,religious,St Andrews Cathedral,圣安德鲁主教座堂,st-andrews,,56.34,-2.788,approx
+university-of-st-andrews,site,campus,University of St Andrews,圣安德鲁斯大学,st-andrews,,56.3417,-2.793,approx
+bicester,locality,,Bicester,比斯特,gb-england,,51.900,-1.153,approx
+covent-garden,site,landmark,Covent Garden,科文特花园,london,,51.5117,-0.124,approx
+winterbourne-botanic-garden,site,park,Winterbourne Botanic Garden,温特伯恩植物园,birmingham,,52.453,-1.924,approx
+bicester-village,site,landmark,Bicester Village,比斯特购物村,bicester,,51.8920,-1.1560,approx
+us-mn,region,,Minnesota,明尼苏达州,us,,,,
+us-il,region,,Illinois,伊利诺伊州,us,,,,
+us-mi,region,,Michigan,密歇根州,us,,,,
+minneapolis,locality,,Minneapolis,明尼阿波利斯,us-mn,,44.981944,-93.269167,legacy
+saint-paul,locality,,Saint Paul,圣保罗,us-mn,minneapolis,44.9537,-93.0900,approx
+bloomington,locality,,Bloomington,布卢明顿,us-mn,minneapolis,44.8408,-93.2983,approx
+chicago,locality,,Chicago,芝加哥,us-il,,41.881944,-87.627778,legacy
+detroit,locality,,Detroit,底特律,us-mi,,42.331667,-83.045833,legacy
+msp,site,airport,MSP - Minneapolis–Saint Paul International Airport,明尼阿波利斯-圣保罗国际机场,minneapolis,,44.8848,-93.2223,approx
+ord,site,airport,ORD - Chicago O'Hare International Airport,芝加哥奥黑尔国际机场,chicago,,41.9742,-87.9073,approx
+dtw,site,airport,DTW - Detroit Metropolitan Wayne County Airport,底特律都会韦恩县机场,detroit,,42.2162,-83.3554,approx
+minnesota-state-capitol,site,landmark,Minnesota State Capitol,明尼苏达州议会大厦,saint-paul,,44.9551,-93.1022,approx
+minnesota-history-center,site,museum,Minnesota History Center,明尼苏达历史中心,saint-paul,,44.9497,-93.1058,approx
+university-of-minnesota,site,campus,University of Minnesota,明尼苏达大学,minneapolis,,44.974,-93.2277,approx
+mill-ruins-park,site,park,Mill Ruins Park,磨坊遗址公园,minneapolis,,44.98,-93.258,approx
+millennium-park,site,park,Millennium Park,千禧公园,chicago,,41.8826,-87.6226,approx
+magnificent-mile,site,landmark,Magnificent Mile,华丽一英里,chicago,,41.8948,-87.6242,approx
+art-institute-of-chicago,site,museum,Art Institute of Chicago,芝加哥艺术博物馆,chicago,,41.8796,-87.6237,approx
+navy-pier,site,landmark,Navy Pier,海军码头,chicago,,41.8917,-87.6043,approx
+john-hancock-center,site,landmark,John Hancock Center,约翰·汉考克中心,chicago,,41.8988,-87.6229,approx
+mall-of-america,site,landmark,Mall of America,美国购物中心,bloomington,,44.8549,-93.2422,approx
+kassam-stadium,site,stadium,Kassam Stadium,卡森体育场,oxford,,51.7164,-1.2081,approx
+brighton,locality,,Brighton,布赖顿,gb-england,,50.820833,-0.1375,legacy
+portsmouth,locality,,Portsmouth,朴次茅斯,gb-england,,50.805833,-1.087222,legacy
+penzance,locality,,Penzance,彭赞斯,gb-england,,50.119,-5.537,legacy
+st-ives,locality,,St Ives,圣艾夫斯,gb-england,,50.211,-5.48,legacy
+us-wa,region,,Washington,华盛顿州,us,,,,
+us-or,region,,Oregon,俄勒冈州,us,,,,
+seattle,locality,,Seattle,西雅图,us-wa,,47.609722,-122.333056,approx
+seatac,locality,,SeaTac,西塔科,us-wa,seattle,47.4416,-122.2935,approx
+portland,locality,,Portland,波特兰,us-or,,45.52,-122.681944,approx
+royal-pavilion,site,landmark,Royal Pavilion,英王阁,brighton,,50.8224,-0.1376,approx
+brighton-palace-pier,site,landmark,Brighton Palace Pier,布赖顿宫殿码头,brighton,,50.8169,-0.1367,approx
+brighton-i360,site,landmark,Brighton i360,布赖顿i360,brighton,,50.8214,-0.1503,approx
+seven-sisters,site,natural,Seven Sisters,七姐妹岩,east-dean,,50.7470,0.1830,approx
+spinnaker-tower,site,landmark,Spinnaker Tower,斯宾纳克塔,portsmouth,,50.7956,-1.1085,approx
+portsmouth-historic-dockyard,site,landmark,Portsmouth Historic Dockyard,朴茨茅斯历史船坞,portsmouth,,50.8003,-1.1085,approx
+mount-s-bay,site,natural,Mount's Bay,芒特湾,penzance,,50.11,-5.51,approx
+minack-theatre,site,landmark,Minack Theatre,米纳克剧场,porthcurno,,50.0412,-5.651,approx
+land-s-end,site,natural,Land's End,兰兹角,sennen,,50.0657,-5.7132,approx
+st-ives-harbour-beach,site,natural,St Ives Harbour Beach,圣艾夫斯港口海滩,st-ives,,50.214,-5.479,approx
+st-ives-head,site,natural,St Ives Head,圣艾夫斯岬角,st-ives,,50.2188,-5.477,approx
+tate-st-ives,site,museum,Tate St Ives,泰特圣艾夫斯,st-ives,,50.2147,-5.4837,approx
+sea,site,airport,SEA - Seattle–Tacoma International Airport,西雅图-塔科马国际机场,seatac,,47.4502,-122.3088,approx
+pike-place-market,site,landmark,Pike Place Market,派克市场,seattle,,47.6097,-122.3422,approx
+university-of-washington,site,campus,University of Washington,华盛顿大学,seattle,,47.6553,-122.3035,approx
+pearl-district,site,landmark,Pearl District,珍珠区,portland,,45.529,-122.683,approx
+pioneer-courthouse-square,site,landmark,Pioneer Courthouse Square,先锋法院广场,portland,,45.5189,-122.6793,approx
+pittock-mansion,site,landmark,Pittock Mansion,皮托克邸,portland,,45.5252,-122.7163,approx
+east-dean,locality,,East Dean,东迪恩,gb-england,,50.7580,0.2080,approx
+porthcurno,locality,,Porthcurno,波斯科诺,gb-england,,50.0430,-5.6540,approx
+sennen,locality,,Sennen,森嫩,gb-england,,50.0700,-5.6950,approx
+fi,country,,Finland,芬兰,,,,,
+fi-uusimaa,region,,Uusimaa,新地区,fi,,,,
+vantaa,locality,,Vantaa,万塔,fi-uusimaa,,60.294444,25.040278,legacy
+luohe,locality,,Luohe,漯河,cn-henan,,33.5720,114.0160,approx
+bainbridge-island,locality,,Bainbridge Island,班布里奇岛,us-wa,,47.6262,-122.5212,approx
+pvg,site,airport,PVG - Shanghai Pudong International Airport,上海浦东国际机场,shanghai,,31.1443,121.8083,approx
+hel,site,airport,HEL - Helsinki-Vantaa Airport,赫尔辛基-万塔机场,vantaa,,60.3172,24.9633,approx
+zhengzhou-museum,site,museum,Zhengzhou Museum,郑州博物馆,zhengzhou,,34.756,113.612,approx
+kerry-park,site,park,Kerry Park,克里公园,seattle,,47.6295,-122.3599,approx
+bloedel-reserve,site,park,Bloedel Reserve,布洛德尔花园,bainbridge-island,,47.708,-122.548,approx
+hertford-college,site,campus,Hertford College,赫特福德学院,university-of-oxford,,51.7543,-1.2535,approx
+worcester-college,site,campus,Worcester College,伍斯特学院,university-of-oxford,,51.7549,-1.2638,approx
+us-nv,region,,Nevada,内华达州,us,,,,
+us-az,region,,Arizona,亚利桑那州,us,,,,
+las-vegas,locality,,Las Vegas,拉斯维加斯,us-nv,,36.1699,-115.1398,approx
+paradise,locality,,Paradise,帕拉代斯,us-nv,las-vegas,36.0972,-115.1467,approx
+boulder-city,locality,,Boulder City,博尔德城,us-nv,,35.9786,-114.8325,approx
+page,locality,,Page,佩吉,us-az,,36.9147,-111.4558,approx
+sequim,locality,,Sequim,斯奎姆,us-wa,,48.0795,-123.1018,approx
+port-angeles,locality,,Port Angeles,安吉利斯港,us-wa,,48.1181,-123.4307,approx
+forks,locality,,Forks,福克斯,us-wa,,47.9504,-124.3855,approx
+burbank,locality,,Burbank,伯班克,us-ca,los-angeles,34.1808,-118.3090,approx
+las,site,airport,LAS - Harry Reid International Airport,哈里·里德国际机场,paradise,,36.084,-115.1537,approx
+las-vegas-strip,site,landmark,Las Vegas Strip,拉斯维加斯大道,paradise,,36.1147,-115.1728,approx
+mgm-grand-las-vegas,site,landmark,MGM Grand Las Vegas,美高梅大酒店,paradise,,36.1026,-115.1703,approx
+luxor-las-vegas,site,landmark,Luxor Las Vegas,卢克索酒店,paradise,,36.0955,-115.1761,approx
+caesars-palace,site,landmark,Caesars Palace,恺撒宫赌场,paradise,,36.1162,-115.1745,approx
+bellagio,site,landmark,Bellagio,百乐宫酒店,paradise,,36.1126,-115.1767,approx
+the-venetian-las-vegas,site,landmark,The Venetian Las Vegas,威尼斯人酒店,paradise,,36.1212,-115.1697,approx
+wynn-las-vegas,site,landmark,Wynn Las Vegas,永利拉斯维加斯,paradise,,36.1265,-115.1657,approx
+sphere,site,landmark,Sphere,球幕,paradise,,36.1208,-115.1622,approx
+allegiant-stadium,site,stadium,Allegiant Stadium,忠实体育场,paradise,,36.0909,-115.1833,approx
+lake-powell,site,natural,Lake Powell,鲍威尔湖,page,,36.996,-111.487,approx
+glen-canyon-dam,site,landmark,Glen Canyon Dam,格伦峡谷大坝,page,,36.9375,-111.484,approx
+antelope-canyon,site,natural,Antelope Canyon,羚羊峡谷,page,,36.8619,-111.3743,approx
+horseshoe-bend,site,natural,Horseshoe Bend,马蹄湾,page,,36.8791,-111.5104,approx
+hoover-dam,site,landmark,Hoover Dam,胡佛水坝,boulder-city,,36.0161,-114.7377,approx
+hemenway-park,site,park,Hemenway Park,赫门威公园,boulder-city,,35.9905,-114.829,approx
+olympic-game-farm,site,park,Olympic Game Farm,奥林匹克野生动物农场,sequim,,48.1373,-123.1466,approx
+hurricane-ridge,site,natural,Hurricane Ridge,飓风岭,port-angeles,,47.9695,-123.4986,approx
+lake-crescent,site,natural,Lake Crescent,新月湖,port-angeles,,48.058,-123.8,approx
+hoh-rainforest,site,natural,Hoh Rainforest,霍河雨林,forks,,47.8607,-123.9348,approx
+ruby-beach,site,natural,Ruby Beach,红宝石海滩,forks,,47.7104,-124.4156,approx
+washington-park-arboretum,site,park,Washington Park Arboretum,华盛顿公园植物园,seattle,,47.6398,-122.2945,approx
+volunteer-park,site,park,Volunteer Park,义工公园,seattle,,47.63,-122.315,approx
+central-waterfront,site,landmark,Central Waterfront,西雅图中央海滨,seattle,,47.6062,-122.3425,approx
+lumen-field,site,stadium,Lumen Field,流明球场,seattle,,47.5952,-122.3316,approx
+getty-villa,site,museum,Getty Villa,盖蒂别墅,los-angeles,,34.0459,-118.565,approx
+warner-bros-studios-burbank,site,landmark,Warner Bros. Studios Burbank,伯班克华纳兄弟片场,burbank,,34.1486,-118.338,approx
+little-tokyo,site,landmark,Little Tokyo,小东京,los-angeles,,34.05,-118.24,approx
+us-hi,region,,Hawaii,夏威夷州,us,,,,
+us-nj,region,,New Jersey,新泽西州,us,,,,
+kailua-kona,locality,,Kailua-Kona,凯卢阿-科纳,us-hi,,19.6400,-155.9969,approx
+hilo,locality,,Hilo,希洛,us-hi,,19.7074,-155.0885,approx
+honolulu,locality,,Honolulu,檀香山,us-hi,,21.3069,-157.8583,approx
+east-rutherford,locality,,East Rutherford,东拉瑟福德,us-nj,new-york,40.8340,-74.0970,approx
+edmonds,locality,,Edmonds,埃德蒙兹,us-wa,seattle,47.8107,-122.3774,approx
+kingston,locality,,Kingston,金斯顿,us-wa,,47.7985,-122.4982,approx
+issaquah,locality,,Issaquah,伊瑟阔,us-wa,seattle,47.5301,-122.0326,approx
+bellevue,locality,,Bellevue,贝尔维尤,us-wa,seattle,47.6101,-122.2015,approx
+metropolitan-museum-of-art,site,museum,Metropolitan Museum of Art,大都会艺术博物馆,new-york,,40.7794,-73.9632,approx
+grand-central-terminal,site,landmark,Grand Central Terminal,大中央总站,new-york,,40.7527,-73.9772,approx
+central-park,site,park,Central Park,中央公园,new-york,,40.7829,-73.9654,approx
+rockefeller-center,site,landmark,Rockefeller Center,洛克菲勒中心,new-york,,40.7587,-73.9787,approx
+flushing,site,landmark,Flushing,法拉盛,new-york,,40.76,-73.83,approx
+metlife-stadium,site,stadium,MetLife Stadium,大都会人寿体育场,east-rutherford,,40.8135,-74.0745,approx
+koa,site,airport,KOA - Ellison Onizuka Kona International Airport,埃利森·鬼冢科纳国际机场,kailua-kona,,19.7388,-156.0456,approx
+ito,site,airport,ITO - Hilo International Airport,希洛国际机场,hilo,,19.7203,-155.0485,approx
+hnl,site,airport,HNL - Daniel K. Inouye International Airport,丹尼尔·井上国际机场,honolulu,,21.3245,-157.9251,approx
+kilauea,area,natural,Kīlauea,基拉韦厄火山,us-hi,,19.421,-155.287,approx
+punaluu-beach,area,natural,Punaluʻu Beach,普纳鲁乌黑沙滩,us-hi,,19.136,-155.504,approx
+mauna-kea,area,natural,Mauna Kea,冒纳凯阿火山,us-hi,,19.8207,-155.4681,approx
+puukohola-heiau-national-historic-site,area,landmark,Puʻukoholā Heiau National Historic Site,普乌科霍拉神庙国家历史遗址,us-hi,,20.027,-155.821,approx
+pololu-valley,area,natural,Pololū Valley,波洛卢山谷,us-hi,,20.204,-155.733,approx
+akaka-falls,area,natural,ʻAkaka Falls,阿卡卡瀑布,us-hi,,19.854,-155.152,approx
+liliuokalani-park-and-gardens,site,park,Liliʻuokalani Park and Gardens,利留卡拉尼公园和花园,hilo,,19.726,-155.068,approx
+carlsmith-beach-park,site,park,Carlsmith Beach Park,卡尔史密斯海滩公园,hilo,,19.734,-155.02,approx
+wailuku-river-state-park,site,park,Wailuku River State Park,怀卢库河州立公园,hilo,,19.719,-155.109,approx
+university-of-hawaii-at-hilo,site,campus,University of Hawaiʻi at Hilo,夏威夷大学希洛分校,hilo,,19.701,-155.081,approx
+richardson-ocean-park,site,park,Richardson Ocean Park,理查森海洋公园,hilo,,19.736,-155.013,approx
+nuuanu-pali,site,natural,Nuʻuanu Pali,努阿努帕利瞭望台,honolulu,,21.367,-157.793,approx
+kualoa-ranch,area,park,Kualoa Ranch,古兰尼牧场,us-hi,,21.521,-157.837,approx
+waikiki,site,landmark,Waikīkī,怀基基,honolulu,,21.276,-157.827,approx
+ala-moana-center,site,landmark,Ala Moana Center,阿拉莫阿那中心,honolulu,,21.291,-157.843,approx
+ko-olina,area,natural,Ko Olina,奥利纳度假村,us-hi,,21.336,-158.122,approx
+diamond-head,site,natural,Diamond Head,钻石头山,honolulu,,21.262,-157.806,approx
+iolani-palace,site,landmark,ʻIolani Palace,伊奥拉尼宫,honolulu,,21.3068,-157.8587,approx
+pearl-harbor,site,landmark,Pearl Harbor,珍珠港,honolulu,,21.365,-157.95,approx
+discovery-park,site,park,Discovery Park,发现公园,seattle,,47.6573,-122.406,approx
+gas-works-park,site,park,Gas Works Park,煤气厂公园,seattle,,47.6456,-122.3344,approx
+space-needle,site,landmark,Space Needle,太空针塔,seattle,,47.6205,-122.3493,approx
+ballard-locks,site,landmark,Ballard Locks,巴拉德船闸,seattle,,47.6655,-122.397,approx
+olympic-beach,site,natural,Olympic Beach,奥林匹克海滩,edmonds,,47.812,-122.387,approx
+tiger-mountain,site,natural,Tiger Mountain,老虎山,issaquah,,47.488,-121.947,approx
+cougar-mountain,site,natural,Cougar Mountain,美洲狮山,bellevue,,47.521,-122.096,approx
+mount-rainier,area,natural,Mount Rainier,雷尼尔山,us-wa,,46.786,-121.735,approx
+rattlesnake-ledge,area,natural,Rattlesnake Ledge,响尾蛇岭,us-wa,,47.435,-121.769,approx
+mount-pilchuck,area,natural,Mount Pilchuck,皮尔查克山,us-wa,,48.058,-121.797,approx
+ca,country,,Canada,加拿大,,,,,
+ca-bc,region,,British Columbia,不列颠哥伦比亚省,ca,,,,
+us-mt,region,,Montana,蒙大拿州,us,,,,
+us-wy,region,,Wyoming,怀俄明州,us,,,,
+vancouver,locality,,Vancouver,温哥华,ca-bc,,49.2827,-123.1207,approx
+richmond-bc,locality,,Richmond,列治文,ca-bc,vancouver,49.1666,-123.1336,approx
+sacramento,locality,,Sacramento,萨克拉门托,us-ca,,38.5816,-121.4944,approx
+davis,locality,,Davis,戴维斯,us-ca,,38.5449,-121.7405,approx
+san-jose,locality,,San Jose,圣何塞,us-ca,,37.3382,-121.8863,approx
+fremont,locality,,Fremont,弗里蒙特,us-ca,san-jose,37.5485,-121.9886,approx
+waltham,locality,,Waltham,沃尔瑟姆,us-ma,boston,42.3765,-71.2356,approx
+bozeman,locality,,Bozeman,博兹曼,us-mt,,45.6770,-111.0429,approx
+mount-vernon,locality,,Mount Vernon,弗农山,us-wa,,48.4212,-122.3341,approx
+vashon-island,locality,,Vashon Island,瓦雄岛,us-wa,,47.4473,-122.4598,approx
+yellowstone,area,natural,Yellowstone National Park,黄石国家公园,us-wy,,44.4280,-110.5885,approx
+mount-teneriffe,area,natural,Mount Teneriffe,特内里费山,us-wa,,47.4860,-121.7010,approx
+green-river-gorge,area,natural,Green River Gorge,绿河峡谷,us-wa,,47.2840,-121.9500,approx
+crystal-mountain,area,natural,Crystal Mountain,水晶山,us-wa,,46.9350,-121.4740,approx
+san,site,airport,SAN - San Diego International Airport,圣迭戈国际机场,san-diego,,32.7338,-117.1933,approx
+san-diego-convention-center,site,landmark,San Diego Convention Center,圣迭戈会议中心,san-diego,,32.7064,-117.1618,approx
+gaslamp-quarter,site,landmark,Gaslamp Quarter,煤气灯街区,san-diego,,32.711,-117.16,approx
+la-jolla-cove,site,natural,La Jolla Cove,拉霍亚湾,san-diego,,32.85,-117.272,approx
+balboa-park,site,park,Balboa Park,巴尔沃亚公园,san-diego,,32.7341,-117.1446,approx
+smf,site,airport,SMF - Sacramento International Airport,萨克拉门托国际机场,sacramento,,38.6954,-121.5908,approx
+old-sacramento,site,landmark,Old Sacramento,萨克拉门托历史城区,sacramento,,38.583,-121.505,approx
+california-state-railroad-museum,site,museum,California State Railroad Museum,加州铁路博物馆,sacramento,,38.5849,-121.5044,approx
+california-state-capitol,site,landmark,California State Capitol,加利福尼亚州议会大厦,sacramento,,38.5766,-121.4934,approx
+sjc,site,airport,SJC - San José Mineta International Airport,圣何塞峰田国际机场,san-jose,,37.3639,-121.9289,approx
+bos,site,airport,BOS - Logan International Airport,洛根国际机场,boston,,42.3656,-71.0096,approx
+longhu-wetland-park,site,park,Longhu Wetland Park,龙湖湿地公园,zhengzhou,,34.812,113.726,approx
+bzn,site,airport,BZN - Bozeman Yellowstone International Airport,博兹曼黄石国际机场,bozeman,,45.7775,-111.153,approx
+montana-state-university,site,campus,Montana State University,蒙大拿州立大学,bozeman,,45.6674,-111.0497,approx
+grand-prismatic-spring,site,natural,Grand Prismatic Spring,大棱镜温泉,yellowstone,,44.5251,-110.8382,approx
+old-faithful,site,natural,Old Faithful,老忠实间歇泉,yellowstone,,44.4605,-110.8281,approx
+morning-glory-pool,site,natural,Morning Glory Pool,牵牛花池,yellowstone,,44.475,-110.8432,approx
+yellowstone-lake,site,natural,Yellowstone Lake,黄石湖,yellowstone,,44.462,-110.333,approx
+lamar-valley,site,natural,Lamar Valley,拉玛河谷,yellowstone,,44.898,-110.256,approx
+mammoth-hot-springs,site,natural,Mammoth Hot Springs,猛犸温泉,yellowstone,,44.9766,-110.7036,approx
+queen-elizabeth-park,site,park,Queen Elizabeth Park,伊丽莎白女王公园,vancouver,,49.2418,-123.1126,approx
+gastown-steam-clock,site,landmark,Gastown Steam Clock,煤气镇蒸汽钟,vancouver,,49.2844,-123.1089,approx
+granville-island,site,landmark,Granville Island,格兰维尔岛,vancouver,,49.2712,-123.134,approx
+roozengaarde,site,park,RoozenGaarde,罗森花园,mount-vernon,,48.419,-122.39,approx
+alki-beach-park,site,park,Alki Beach Park,阿尔基海滩公园,seattle,,47.579,-122.41,approx
+green-lake,site,park,Green Lake,绿湖,seattle,,47.68,-122.329,approx
+amazon-spheres,site,landmark,Amazon Spheres,亚马逊球,seattle,,47.6157,-122.3395,approx
+warren-g-magnuson-park,site,park,Warren G. Magnuson Park,马格努森公园,seattle,,47.681,-122.254,approx

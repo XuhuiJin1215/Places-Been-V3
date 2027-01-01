@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Places Been</title>
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="theme-color" content="#f4efe4">
+<link rel="stylesheet" href="vendor/maplibre-gl.css">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div id="map" aria-label="Map of places visited"></div>
+<div id="labels" aria-hidden="true"></div>
+
+<aside id="panel">
+  <header id="head">
+    <div class="titlerow">
+      <h1 data-i18n="title">Places Been</h1>
+      <span class="hbtns"><button id="lang" type="button" title="Switch language" hidden>中文</button><button id="collapse" type="button" aria-label="Hide panel">‹</button></span>
+    </div>
+    <p id="span" class="sub"></p>
+    <dl id="stats"></dl>
+    <nav id="tabs" role="tablist">
+      <button type="button" data-tab="trips" class="on" data-i18n="tabTrips">Trips</button>
+      <button type="button" data-tab="places" data-i18n="tabPlaces">Places</button>
+      <button type="button" data-tab="stats" data-i18n="tabStats">Stats</button>
+    </nav>
+  </header>
+  <div id="body"></div>
+</aside>
+
+<button id="reopen" type="button"><span aria-hidden="true">›</span><span>Places Been</span></button>
+
+<div id="legend"></div>
+
+<div id="timeline">
+  <div id="tl-head"><span id="tl-label"></span><button id="tl-clear" type="button" hidden></button></div>
+  <div id="tl-bars"></div>
+</div>
+
+<div id="tip" hidden></div>
+
+<script src="vendor/maplibre-gl.js"></script>
+<script src="assets/basemap.js"></script>
+<script src="assets/admin1.js"></script>
+<script src="assets/data.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
