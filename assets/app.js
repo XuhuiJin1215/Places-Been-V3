@@ -638,7 +638,6 @@ function countryDetail(p) {
   const cf = [[cities.length, t('cities')], [new Set(vs.filter(v => P[v.place_id].type !== 'locality').map(v => v.place_id)).size, t('sitesT')], [trips.size, t('trips')]]; if (feats.length) cf.push([vdiv.length, t('divisions')]);
   h += `<dl class="tiles c4">${cf.map(f => `<div><dt>${f[1]}</dt><dd>${f[0]}</dd></div>`).join('')}</dl>`;
   if (feats.length) {
-    h += sect(t('divVisited'));
     vdiv.sort((a, b) => S.divs[b.properties.k].size - S.divs[a.properties.k].size).forEach(f => {
       h += `<div class="div">${esc(divName(f))}</div>`;
       const k = f.properties.k, locs = S.divLocs[k];

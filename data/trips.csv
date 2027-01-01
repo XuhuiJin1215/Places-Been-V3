@@ -6,15 +6,15 @@ id,origin_id,date,date_note,round_trip,certainty,note,name_en,name_zh
 2006-hainan,zhengzhou,2006-01-10~2006-01-17,,explicit,documented,,Hainan,海南
 2006-beijing,zhengzhou,2006-02-06~2006-02-09,"Out on 6 February, back on 9 February",mirror,remembered,,,
 2006-east-china,zhengzhou,2006-07~2006-08,Summer holiday,explicit,remembered,,East China,华东
-2007-guilin,zhengzhou,2007-07~2007-08,Summer holiday,explicit,remembered,,,
+2007-guilin,zhengzhou,2007-07~2007-08,Summer holiday,explicit,remembered,,Guilin,桂林
 2007-sanmenxia,zhengzhou,2007-07~2007-08,Summer holiday,mirror,remembered,,,
-2008-xiping-zhoukou,zhengzhou,2008-02,Chinese New Year,explicit,remembered,,,
-2008-baiyun-dengfeng,zhengzhou,2008-08-08~2008-08-24,"August, during the Beijing Olympics (8 to 24 August)",explicit,remembered,,,
+2008-xiping-zhoukou,zhengzhou,2008-02,Chinese New Year,explicit,remembered,,Xiping & Zhoukou,西平与周口
+2008-baiyun-dengfeng,zhengzhou,2008-08-08~2008-08-24,"August, during the Beijing Olympics (8 to 24 August)",explicit,remembered,,Baiyun Mountain & Shaolin Temple,白云山与少林寺
 2009-beijing,zhengzhou,2009-06-22~2009-06-24,22 to 24 June,mirror,documented,,,
 2009-usa,zhengzhou,2009-06-28~2009-07-16,28 June to 16 July,explicit,documented,,United States,美国
 2011-kaifeng,zhengzhou,2011-02-16~2011-02-18,Arrived 16 February; stayed 2 or 3 days,mirror,remembered,,,
 2011-beijing,zhengzhou,2011-04-29~2011-05-03,29 April to 3 May,mirror,documented,,,
-2011-shandong-dalian,zhengzhou,2011-07~2011-08-15,Start date lost; flight home 15 August,explicit,remembered,,Shandong Penisula & Dalian,山东与大连
+2011-shandong-dalian,zhengzhou,2011-07~2011-08-15,Start date lost; flight home 15 August,explicit,remembered,,Shandong Peninsula & Dalian,山东半岛与大连
 2014-jinan,zhengzhou,2014-06-27~2014-06-28,27 to 28 June,mirror,documented,,,
 2014-kaifeng,zhengzhou,2014-07-10,Same-day return,mirror,documented,,,
 2014-australia-nz,zhengzhou,2014-07-24~2014-08-04,Flight dates are departure dates,explicit,documented,,Australia & New Zealand,澳大利亚与新西兰
@@ -32,7 +32,7 @@ id,origin_id,date,date_note,round_trip,certainty,note,name_en,name_zh
 2015-03-17-shenzhen,hong-kong,2015-03-17,Same-day return,mirror,documented,,,
 2015-04-guangzhou,hong-kong,2015-04-03~2015-04-04,,explicit,documented,,,
 2015-04-18-shenzhen,hong-kong,2015-04-18,Same-day return,mirror,documented,,,
-2015-05-guangzhou,hong-kong,2015-05-13~2015-07-12,,explicit,documented,Three short returns to Hong Kong during the stay,Guangzhou,广州
+2015-05-guangzhou,hong-kong,2015-05-13~2015-07-12,,explicit,documented,Three short returns to Hong Kong during the stay,"Guangzhou, Fuzhou & Zhengzhou",广州、福州与郑州
 2015-europe,hong-kong,2015-07-12~2015-08-04,Flight dates are departure dates,explicit,documented,,Southern Europe,南欧
 2015-08-zhengzhou,hong-kong,2015-08-04~2015-08-25,,explicit,documented,,,
 2015-09-03-shenzhen,hong-kong,2015-09-03,Same-day return,mirror,documented,,,
@@ -45,22 +45,22 @@ id,origin_id,date,date_note,round_trip,certainty,note,name_en,name_zh
 2015-12-zhengzhou,hong-kong,2015-12-25~2016-01-08,,explicit,documented,,,
 2016-02-zhengzhou,hong-kong,2016-02-06~2016-02-14,Chinese New Year,explicit,documented,,,
 2016-03-29-shenzhen,hong-kong,2016-03-29,Same-day return,mirror,documented,,,
-2016-05-china,hong-kong,2016-05-07~2016-05-30,,explicit,documented,,China,从厦门到成都
+2016-05-china,hong-kong,2016-05-07~2016-05-30,,explicit,documented,,China,中国
 2016-06-zhengzhou,hong-kong,2016-06-01~2016-08-24,Summer,explicit,documented,,,
 2016-09-10-shenzhen,hong-kong,2016-09-10,Same-day return,mirror,documented,,,
 2016-09-fuzhou,hong-kong,2016-09-16~2016-09-18,,explicit,documented,,,
 2016-12-zhengzhou,hong-kong,2016-12-24~2017-01-03,,explicit,documented,,,
 2017-01-move-birmingham,hong-kong,2017-01-04,,none,documented,,Move to Birmingham,迁居伯明翰
 2017-01-22-stratford,birmingham,2017-01-22,Same-day return,mirror,documented,,,
-2017-01-bristol-salisbury,birmingham,2017-01-28~2017-01-29,,explicit,documented,,"Bristol, Bath & Stonehedge",布里斯托尔 · 巴斯 · 巨石阵
+2017-01-bristol-salisbury,birmingham,2017-01-28~2017-01-29,,explicit,documented,,"Bristol, Bath & Stonehenge",布里斯托尔、巴斯与巨石阵
 2017-02-01-york,birmingham,2017-02-01,Same-day return,mirror,documented,,,
-2017-02-cambridge-oxford,birmingham,2017-02-04~2017-02-05,,explicit,documented,,,
-2017-02-liverpool-manchester,birmingham,2017-02-11~2017-02-12,,explicit,documented,,,
+2017-02-cambridge-oxford,birmingham,2017-02-04~2017-02-05,,explicit,documented,,Cambridge & Oxford,剑桥与牛津
+2017-02-liverpool-manchester,birmingham,2017-02-11~2017-02-12,,explicit,documented,,Liverpool & Manchester,利物浦与曼彻斯特
 2017-02-26-london,birmingham,2017-02-26,Same-day return,mirror,documented,,,
-2017-03-isles-morocco,birmingham,2017-03-21~2017-04-11,,explicit,documented,,"Channel Islands, Ireland & Morocco",海峡群岛、爱尔兰与摩洛哥
+2017-03-isles-morocco,birmingham,2017-03-21~2017-04-11,,explicit,documented,,"Crown Dependencies, Ireland & Morocco",皇家属地、爱尔兰与摩洛哥
 2017-04-manchester,birmingham,2017-04-20~2017-04-21,,mirror,documented,,,
 2017-06-03-cardiff,birmingham,2017-06-03,Same-day return,explicit,documented,,,
-2017-06-move-zhengzhou,birmingham,2017-06-26~2017-06-30,,none,documented,,Dubai on the way to Zhengzhou,经迪拜回郑州
+2017-06-move-zhengzhou,birmingham,2017-06-26~2017-06-30,,none,documented,,Dubai & Abu Dhabi,迪拜与阿布扎比
 2017-07-beijing,zhengzhou,2017-07-06~2017-08-12,,mirror,documented,,,
 2017-08-move-hong-kong,zhengzhou,2017-08-19,,none,documented,,Return to Hong Kong,返回香港
 2017-12-15-shenzhen,hong-kong,2017-12-15,Same-day return,explicit,documented,,,
@@ -72,12 +72,12 @@ id,origin_id,date,date_note,round_trip,certainty,note,name_en,name_zh
 2018-05-16-macau,hong-kong,2018-05-16,Same-day return,mirror,documented,,,
 2018-05-move-zhengzhou,hong-kong,2018-05-22,,none,documented,,Leaving Hong Kong,离开香港
 2018-06-wuhan,zhengzhou,2018-06-24~2018-06-27,,mirror,documented,,,
-2018-07-shanghai,zhengzhou,2018-07-04~2018-08-19,,explicit,documented,,,
+2018-07-shanghai,zhengzhou,2018-07-04~2018-08-19,,explicit,documented,,Shanghai,上海
 2018-08-nanjing,zhengzhou,2018-08-31~2018-09-03,,mirror,documented,,,
 2018-09-shanghai,zhengzhou,2018-09-14~2018-09-16,,mirror,documented,,,
 2018-09-move-oxford,zhengzhou,2018-09-18~2018-09-19,,none,documented,,Move to Oxford,迁居牛津
 2018-09-london,oxford,2018-09-22~2018-09-24,,mirror,documented,,,
-2018-09-birmingham-coventry,oxford,2018-09-29~2018-09-30,,explicit,documented,,,
+2018-09-birmingham-coventry,oxford,2018-09-29~2018-09-30,,explicit,documented,,Birmingham & Coventry,伯明翰与考文垂
 2018-10-12-london,oxford,2018-10-12,Same-day return,mirror,documented,,,
 2018-10-20-manchester,oxford,2018-10-20,Same-day return,mirror,documented,,,
 2018-11-london,oxford,2018-11-28~2018-11-29,,mirror,documented,,,
@@ -87,14 +87,14 @@ id,origin_id,date,date_note,round_trip,certainty,note,name_en,name_zh
 2018-12-22-london,oxford,2018-12-22,Same-day return,mirror,documented,,,
 2019-01-05-windsor,oxford,2019-01-05,Same-day return,mirror,documented,,,
 2019-02-17-woodstock,oxford,2019-02-17,Same-day return,mirror,documented,,,
-2019-03-italy-malta,oxford,2019-03-16~2019-03-24,,explicit,documented,,Northern Italy & Malta,意大利北部与马耳他
+2019-03-italy-malta,oxford,2019-03-16~2019-03-24,,explicit,documented,,Italy & Malta,意大利与马耳他
 2019-04-10-london,oxford,2019-04-10,Same-day return,mirror,documented,,,
 2019-06-porto,oxford,2019-06-09~2019-06-10,,explicit,documented,,,
 2019-06-23-london,oxford,2019-06-23,Same-day return,mirror,documented,,,
 2019-07-10-london,oxford,2019-07-10,Same-day return,mirror,documented,,,
-2019-08-amsterdam,oxford,2019-08-21~2019-08-25,,explicit,documented,,,
-2019-09-zhengzhou,oxford,2019-09-10~2019-09-24,,explicit,documented,,,
-2019-09-scotland,oxford,2019-09-27~2019-10-02,,explicit,documented,,Scotland,爱丁堡与苏格兰高地
+2019-08-amsterdam,oxford,2019-08-21~2019-08-25,,explicit,documented,,Amsterdam,阿姆斯特丹
+2019-09-zhengzhou,oxford,2019-09-10~2019-09-24,,explicit,documented,,Zhengzhou & Wuhan,郑州与武汉
+2019-09-scotland,oxford,2019-09-27~2019-10-02,,explicit,documented,,Scotland,苏格兰
 2019-10-04-reading,oxford,2019-10-04,Same-day return,mirror,documented,,,
 2019-10-13-london,oxford,2019-10-13,Same-day return,mirror,documented,,,
 2019-11-17-london,oxford,2019-11-17,Same-day return,mirror,documented,,,
@@ -113,7 +113,7 @@ id,origin_id,date,date_note,round_trip,certainty,note,name_en,name_zh
 2023-09-17-london,oxford,2023-09-17,Same-day return,mirror,documented,,,
 2023-11-move-seattle,oxford,2023-11-10,,none,documented,,Move to Seattle,迁居西雅图
 2023-11-25-bainbridge,seattle,2023-11-25,Same-day return,mirror,documented,,,
-2024-07-las-vegas,seattle,2024-07-03~2024-07-07,,explicit,documented,,,
+2024-07-las-vegas,seattle,2024-07-03~2024-07-07,,explicit,documented,,Las Vegas & Page,拉斯维加斯与佩吉
 2024-09-olympic,seattle,2024-09-01~2024-09-02,,explicit,documented,,Olympic National Park,奥林匹克国家公园
 2024-12-los-angeles,seattle,2024-12-18~2024-12-22,,explicit,documented,,,
 2025-05-25-kingston,seattle,2025-05-25,Same-day return,mirror,documented,,,
@@ -125,13 +125,13 @@ id,origin_id,date,date_note,round_trip,certainty,note,name_en,name_zh
 2026-01-17-teneriffe,seattle,2026-01-17,Same-day return,mirror,documented,,,
 2026-04-san-diego,seattle,2026-04-17~2026-04-22,,explicit,documented,,,
 2026-04-25-mount-vernon,seattle,2026-04-25,Same-day return,mirror,documented,,,
-2026-05-sacramento,seattle,2026-05-28~2026-05-29,,explicit,documented,,,
+2026-05-sacramento,seattle,2026-05-28~2026-05-29,,explicit,documented,,Sacramento & Davis,萨克拉门托与戴维斯
 2026-06-21-green-river,seattle,2026-06-21,Same-day return,mirror,documented,,,
 2026-07-new-york,seattle,2026-07-17~2026-07-20,,explicit,documented,,New York,纽约
 2026-07-25-vashon,seattle,2026-07-25,Same-day return,mirror,documented,,,
 2026-08-china,seattle,2026-08-06~2026-08-20,,explicit,documented,,China,中国
 2026-08-boston,seattle,2026-08-30~2026-09-04,,explicit,documented,,,
-2026-09-rainier,seattle,2026-09-12~2026-09-13,,explicit,documented,,,
-2026-09-yellowstone,seattle,2026-09-24~2026-09-28,,explicit,documented,,Yellowstone National Park,黄石
+2026-09-rainier,seattle,2026-09-12~2026-09-13,,explicit,documented,,Mount Rainier,雷尼尔山
+2026-09-yellowstone,seattle,2026-09-24~2026-09-28,,explicit,documented,,Yellowstone National Park,黄石国家公园
 2026-11-vancouver,seattle,2026-11-26~2026-11-28,,explicit,documented,,,
 2026-12-san-jose,seattle,2026-12-10~2026-12-12,,explicit,documented,,,
