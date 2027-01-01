@@ -60,7 +60,7 @@ id,origin_id,date,date_note,round_trip,certainty,note,name_en,name_zh
 2017-03-isles-morocco,birmingham,2017-03-21~2017-04-11,,explicit,documented,,"Crown Dependencies, Ireland & Morocco",皇家属地、爱尔兰与摩洛哥
 2017-04-manchester,birmingham,2017-04-20~2017-04-21,,mirror,documented,,,
 2017-06-03-cardiff,birmingham,2017-06-03,Same-day return,explicit,documented,,,
-2017-06-move-zhengzhou,birmingham,2017-06-26~2017-06-30,,none,documented,,Dubai & Abu Dhabi,迪拜与阿布扎比
+2017-06-move-zhengzhou,birmingham,2017-06-26~2017-06-30,,none,documented,,United Arab Emirates,阿拉伯联合酋长国
 2017-07-beijing,zhengzhou,2017-07-06~2017-08-12,,mirror,documented,,,
 2017-08-move-hong-kong,zhengzhou,2017-08-19,,none,documented,,Return to Hong Kong,返回香港
 2017-12-15-shenzhen,hong-kong,2017-12-15,Same-day return,explicit,documented,,,
@@ -82,7 +82,7 @@ id,origin_id,date,date_note,round_trip,certainty,note,name_en,name_zh
 2018-10-20-manchester,oxford,2018-10-20,Same-day return,mirror,documented,,,
 2018-11-london,oxford,2018-11-28~2018-11-29,,mirror,documented,,,
 2018-12-08-cambridge,oxford,2018-12-08,Same-day return,mirror,documented,,,
-2018-12-alps,oxford,2018-12-09~2018-12-16,,explicit,documented,,"Paris, Val Thorens & Geneva",巴黎、瓦尔托朗与日内瓦
+2018-12-alps,oxford,2018-12-09~2018-12-16,,explicit,documented,,France & Switzerland,法国与瑞士
 2018-12-london,oxford,2018-12-19~2018-12-20,,explicit,documented,,,
 2018-12-22-london,oxford,2018-12-22,Same-day return,mirror,documented,,,
 2019-01-05-windsor,oxford,2019-01-05,Same-day return,mirror,documented,,,
@@ -106,7 +106,7 @@ id,origin_id,date,date_note,round_trip,certainty,note,name_en,name_zh
 2021-07-07-london,oxford,2021-07-07,Same-day return,explicit,documented,,,
 2021-07-11-london,oxford,2021-07-11,Same-day return,mirror,documented,,,
 2021-12-minnesota-chicago,oxford,2021-12-12~2022-01-11,,explicit,documented,,Minnesota & Chicago,明尼苏达与芝加哥
-2022-09-south-coast,oxford,2022-09-03~2022-09-09,,explicit,documented,,South Coast & Cornwall,英格兰南海岸与康沃尔
+2022-09-south-coast,oxford,2022-09-03~2022-09-09,,explicit,documented,,Southern England & Cornwall,英格兰南部与康沃尔
 2022-12-seattle,oxford,2022-12-12~2023-01-24,,explicit,documented,,Seattle & Portland,西雅图与波特兰
 2023-04-11-birmingham,oxford,2023-04-11,Same-day return,mirror,documented,,,
 2023-07-china,oxford,2023-07-05~2023-07-26,,explicit,documented,,China,中国
